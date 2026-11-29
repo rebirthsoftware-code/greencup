@@ -3412,7 +3412,7 @@
   }
  ],
  "cash": {
-  "nakit": 3650,
+  "nakit": 845,
   "acc-garanti-bbva": 1343.27,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 480.59,
@@ -3429,6 +3429,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "x92m8uu4mx20xm2u",
+   "date": "2026-11-29",
+   "createdAt": "2026-11-29T15:58:47.819Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 2805,
+   "title": "Karma alışveriş"
+  },
   {
    "id": "olcyj43wmx20vd6t",
    "date": "2026-11-29",
