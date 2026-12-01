@@ -3453,7 +3453,7 @@
   }
  ],
  "cash": {
-  "nakit": 5850,
+  "nakit": 5650,
   "acc-garanti-bbva": 11926.52,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 480.59,
@@ -3470,6 +3470,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "9s2x9rzrmx4ru2tu",
+   "date": "2026-12-01",
+   "createdAt": "2026-12-01T14:07:24.882Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 200,
+   "title": "Barış"
+  },
   {
    "id": "7fqliqsdmx4pb7uk",
    "date": "2026-12-01",
