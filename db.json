@@ -802,6 +802,16 @@
  ],
  "transactions": [
   {
+   "id": "c52r68egmx4pb285",
+   "date": "2026-12-01",
+   "createdAt": "2026-12-01T12:56:38.405Z",
+   "customerId": "nb35yakrmu5t27t0",
+   "note": "Geçen aydan craft çanta",
+   "type": "debt",
+   "amount": 5500,
+   "dueDate": "2026-12-15"
+  },
+  {
    "id": "2lbj9it3mx4mttce",
    "customerId": "uswxua2cmw1yim9o",
    "type": "payment",
