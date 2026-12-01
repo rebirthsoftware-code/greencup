@@ -3438,7 +3438,7 @@
   "acc-garanti-bbva": 13943.27,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 480.59,
-  "acc-kuveyt-turk-kk": 5636.97,
+  "acc-kuveyt-turk-kk": 5106.97,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 882.75,
   "acc-sekerbank": 0,
@@ -3451,6 +3451,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "h1jf2nv2mx4n0n3s",
+   "date": "2026-12-01",
+   "createdAt": "2026-12-01T11:52:33.016Z",
+   "type": "out",
+   "account": "acc-kuveyt-turk-kk",
+   "amount": 530,
+   "title": "Kahve"
+  },
   {
    "id": "irnwinnzmx4mzcvf",
    "date": "2026-12-01",
