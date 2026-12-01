@@ -3453,7 +3453,7 @@
   }
  ],
  "cash": {
-  "nakit": 5450,
+  "nakit": 5250,
   "acc-garanti-bbva": 10118.15,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 480.59,
@@ -3470,6 +3470,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "xszxnjz6mx510fph",
+   "date": "2026-12-01",
+   "createdAt": "2026-12-01T18:24:18.054Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 200,
+   "title": "Bahşiş"
+  },
   {
    "id": "hor2rr21mx4x0m7a",
    "date": "2026-12-01",
