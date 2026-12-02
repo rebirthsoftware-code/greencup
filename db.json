@@ -3453,7 +3453,7 @@
   }
  ],
  "cash": {
-  "nakit": 1650,
+  "nakit": 650,
   "acc-garanti-bbva": 8613.96,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 480.59,
@@ -3470,6 +3470,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "tgaqqltimx5zr64u",
+   "date": "2026-12-02",
+   "createdAt": "2026-12-02T10:36:52.302Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 1000,
+   "title": "Anneme çiçek"
+  },
   {
    "id": "b79890owmx55g5ah",
    "date": "2026-12-01",
