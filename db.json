@@ -3453,7 +3453,7 @@
   }
  ],
  "cash": {
-  "nakit": 1940,
+  "nakit": 1390,
   "acc-garanti-bbva": 6113.96,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 480.59,
@@ -3470,6 +3470,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "i9ya3n11mx7b8iqq",
+   "date": "2026-12-03",
+   "createdAt": "2026-12-03T08:46:03.746Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 550,
+   "title": "Berber"
+  },
   {
    "id": "rc0e5gcwmx78an3c",
    "date": "2026-12-03",
