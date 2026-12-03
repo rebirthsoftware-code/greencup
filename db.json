@@ -3463,7 +3463,7 @@
  ],
  "cash": {
   "nakit": 1220,
-  "acc-garanti-bbva": 4913.96,
+  "acc-garanti-bbva": 4529.77,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 9465.01,
   "acc-kuveyt-turk-kk": 119.15,
@@ -3479,6 +3479,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "407du41nmx7z1bd9",
+   "date": "2026-12-03",
+   "createdAt": "2026-12-03T19:52:18.381Z",
+   "type": "out",
+   "account": "acc-garanti-bbva",
+   "amount": 384.19,
+   "title": "Grafiker"
+  },
   {
    "id": "fyllv593mx7vn2n0",
    "date": "2026-12-03",
