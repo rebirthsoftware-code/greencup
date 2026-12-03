@@ -3462,7 +3462,7 @@
   }
  ],
  "cash": {
-  "nakit": 1390,
+  "nakit": 1235,
   "acc-garanti-bbva": 4913.96,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 9465.01,
@@ -3479,6 +3479,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "ss0nglgimx7vmy44",
+   "date": "2026-12-03",
+   "createdAt": "2026-12-03T18:17:09.172Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 155,
+   "title": "Çikolata"
+  },
   {
    "id": "hcxmu52mmx7oin12",
    "date": "2026-12-03",
