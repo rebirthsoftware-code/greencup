@@ -867,6 +867,28 @@
  ],
  "transactions": [
   {
+   "id": "l9bxu7xqmx9grgfs",
+   "date": "2026-12-04",
+   "createdAt": "2026-12-04T20:56:17.661Z",
+   "customerId": "nb35yakrmu5t27t0",
+   "type": "sale",
+   "items": [
+    {
+     "name": "14oz Doublewall Baskılı Yılbaşı",
+     "unit": "adet",
+     "qty": 1000,
+     "unitPrice": 6.2,
+     "amount": 6200,
+     "custom": true
+    }
+   ],
+   "amount": 6200,
+   "invoiced": false,
+   "payment": "vadeli",
+   "dueDate": "2026-12-18",
+   "method": "nakit"
+  },
+  {
    "id": "whyjcehumx9gp7tp",
    "date": "2026-12-04",
    "createdAt": "2026-12-04T20:54:33.195Z",
