@@ -194,6 +194,19 @@
  ],
  "customers": [
   {
+   "id": "sb9sbezbmx92fml2",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-04T14:15:11.133Z",
+   "name": "YULA",
+   "type": "Cafe & Restaurant",
+   "phone": "",
+   "city": "Zonguldak ",
+   "district": "Çaycuma ",
+   "notes": "",
+   "address": "Giriş ",
+   "updatedAt": "2026-12-04T14:15:11.134Z"
+  },
+  {
    "id": "6ya2mvbxmx926zd6",
    "color": "#0E6B3F",
    "createdAt": "2026-12-04T14:08:27.796Z",
