@@ -867,6 +867,28 @@
  ],
  "transactions": [
   {
+   "id": "62gff6y7mx97fw6e",
+   "date": "2026-12-04",
+   "createdAt": "2026-12-04T16:35:21.641Z",
+   "customerId": "s71b9mx2mx8r2lfm",
+   "type": "sale",
+   "items": [
+    {
+     "name": "8oz Doublewall Baskılı",
+     "unit": "adet",
+     "qty": 10000,
+     "unitPrice": 3.1,
+     "amount": 31000,
+     "custom": true
+    }
+   ],
+   "amount": 31000,
+   "invoiced": false,
+   "payment": "vadeli",
+   "dueDate": "2026-12-31",
+   "method": "nakit"
+  },
+  {
    "id": "gisfpx2cmx977r86",
    "customerId": "n0li5b5vmucp3ngk",
    "type": "payment",
