@@ -37,7 +37,7 @@ export function TabBar() {
       </nav>
       <Sheet open={open} onClose={() => setOpen(false)} title="Ne yapmak istiyorsunuz?">
         <div className="fab-grid">
-          <button onClick={() => go('/islem?tur=sale')}><span className="qi blue"><Ic.Truck size={22} /></span>Mal Ver</button>
+          <button onClick={() => go('/islem?tur=sale')}><span className="qi blue"><Ic.Truck size={22} /></span>Satış</button>
           <button onClick={() => go('/islem?tur=payment')}><span className="qi gold"><Ic.Cash size={22} /></span>Tahsilat Gir</button>
           <button onClick={() => go('/islem?tur=visit')}><span className="qi orange"><Ic.Target size={22} /></span>Ziyaret Ekle</button>
           <button onClick={() => go('/musteriler/yeni')}><span className="qi"><Ic.UserPlus size={22} /></span>Yeni Müşteri</button>

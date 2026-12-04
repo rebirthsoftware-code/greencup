@@ -13,7 +13,7 @@ import GoodsSheet from '../components/GoodsSheets';
 
 const TABS = ['Hareketler', 'Ürünler', 'Satışlar', 'Notlar'];
 const TX_FILTERS = [
-  { key: 'tumu', label: 'Tümü' }, { key: 'sale', label: 'Mal Verildi' }, { key: 'debt', label: 'Borç' },
+  { key: 'tumu', label: 'Tümü' }, { key: 'sale', label: 'Satış' }, { key: 'debt', label: 'Borç' },
   { key: 'payment', label: 'Tahsilat' }, { key: 'visit', label: 'Ziyaret' }, { key: 'note', label: 'Not' },
 ];
 const TITLE = TX_TITLE;
@@ -44,6 +44,7 @@ export function TxItem({ t, alloc, onClick }) {
         <div className="tl-foot" style={{ gap: 6 }}>
           {overdue && <span className="badge badge--gecikmis">Gecikmiş</span>}
           {t.type === 'sale' && !t.fromReserve && <span className={`badge ${t.invoiced ? 'badge--aktif' : 'badge--gecikmis'}`}>{t.invoiced ? `Faturalı${t.invoiceNo ? ' · ' + t.invoiceNo : ''}` : 'Faturasız'}</span>}
+          {t.kdvRate > 0 && <span className="badge badge--neutral">KDV dahil %{t.kdvRate}</span>}
           {t.type === 'payment' && <span className="badge badge--blue">{accountName(state, t.method || 'nakit')}</span>}
           {t.attachments?.length > 0 && <span className="badge badge--neutral"><Ic.FileText size={12} /> {t.attachments.length} belge</span>}
         </div>
@@ -56,12 +57,15 @@ export function TxItem({ t, alloc, onClick }) {
 function TxEditor({ tx, onClose }) {
   const { state, updateTransaction, deleteTransaction, setAttachments } = useStore();
   const toast = useToast();
-  const [f, setF] = useState(() => ({ ...tx, items: txItems(tx).map((i) => ({ ...i })), amountStr: toInput(tx.amount ?? '') }));
+  const [f, setF] = useState(() => ({ ...tx, items: txItems(tx).map((i) => ({ ...i })), amountStr: toInput(tx.amount ?? ''), withKdv: !!tx.kdvRate }));
   const set = (k) => (v) => setF({ ...f, [k]: v });
-  const total = f.type === 'sale' && !tx.fromReserve ? f.items.filter(itemOk).reduce((a, i) => a + i.amount, 0) : parseMoney(f.amountStr);
+  const kdvRate = f.kdvRate || state.settings.kdv || 20;
+  const subtotal = f.items.filter(itemOk).reduce((a, i) => a + i.amount, 0);
+  const kdvAmount = f.withKdv ? Math.round(subtotal * kdvRate) / 100 : 0;
+  const total = f.type === 'sale' && !tx.fromReserve ? Math.round((subtotal + kdvAmount) * 100) / 100 : parseMoney(f.amountStr);
   const save = () => {
     const patch = { date: f.date, note: f.note?.trim() || undefined };
-    if (f.type === 'sale' && !tx.fromReserve) Object.assign(patch, { items: f.items.filter(itemOk).map(cleanItem), amount: total, invoiced: f.invoiced, payment: f.payment, dueDate: f.dueDate });
+    if (f.type === 'sale' && !tx.fromReserve) Object.assign(patch, { items: f.items.filter(itemOk).map(cleanItem), amount: total, kdvRate: f.withKdv ? kdvRate : undefined, subtotal: f.withKdv ? subtotal : undefined, kdv: f.withKdv ? kdvAmount : undefined, invoiced: f.invoiced, payment: f.payment, dueDate: f.dueDate });
     if (f.type === 'sale' && tx.fromReserve) Object.assign(patch, { amount: total, payment: total > 0 ? 'vadeli' : 'pesin', dueDate: total > 0 ? (f.dueDate || f.date) : f.date, items: f.items.map((i) => ({ ...i, amount: total, unitPrice: i.qty ? Math.round((total / i.qty) * 100) / 100 : 0 })) });
     if (f.type === 'payment') Object.assign(patch, { amount: total, method: f.method });
     if (f.type === 'debt') Object.assign(patch, { amount: total, dueDate: f.dueDate || f.date });
@@ -74,7 +78,12 @@ function TxEditor({ tx, onClose }) {
       {f.type === 'sale' && !tx.fromReserve && (
         <>
           <ItemsEditor items={f.items} onChange={set('items')} products={state.products} />
-          <div className="card row" style={{ marginBottom: 14 }}><span className="bold">Toplam</span><span className="num">{fmtMoney(total)}</span></div>
+          <div className="card" style={{ marginBottom: 14 }}>
+            {f.withKdv && <div className="row pad small"><span className="muted">Ara Toplam</span><span className="num">{fmtMoney(subtotal)}</span></div>}
+            {f.withKdv && <div className="row pad small"><span className="muted">KDV (%{kdvRate})</span><span className="num">{fmtMoney(kdvAmount)}</span></div>}
+            <div className="row pad"><span className="bold">{f.withKdv ? 'Genel Toplam' : 'Toplam'}</span><span className="num">{fmtMoney(total)}</span></div>
+            <button type="button" className={`btn btn-sm ${f.withKdv ? 'btn-primary' : 'btn-outline'}`} style={{ marginTop: 8, boxShadow: 'none' }} onClick={() => set('withKdv')(!f.withKdv)}>{f.withKdv ? `✓ %${kdvRate} KDV eklendi (kaldır)` : `+ %${kdvRate} KDV ekle`}</button>
+          </div>
           <div className="field"><label>Fatura</label><Segmented light value={f.invoiced ? 'f' : 'nf'} onChange={(v) => set('invoiced')(v === 'f')} options={[{ value: 'f', label: 'Faturalı' }, { value: 'nf', label: 'Faturasız' }]} /></div>
           <div className="field"><label>Ödeme</label><Segmented light value={f.payment} onChange={set('payment')} options={[{ value: 'vadeli', label: 'Vadeli' }, { value: 'pesin', label: 'Peşin' }, { value: 'kismi', label: 'Kısmi' }]} /></div>
           {f.payment !== 'pesin' && <DateField label="Vade Tarihi" value={f.dueDate || ''} onChange={set('dueDate')} />}
@@ -254,7 +263,7 @@ export default function CustomerDetail() {
               </div>
             </div>
           ))}
-          {invoices.length === 0 && <Empty>{salesList.length === 0 ? 'Henüz satış yok.' : 'Bu filtrede satış yok.'} Faturalı / faturasız seçimi Mal Ver ekranında yapılır; dokunarak sonradan da değiştirilebilir.</Empty>}
+          {invoices.length === 0 && <Empty>{salesList.length === 0 ? 'Henüz satış yok.' : 'Bu filtrede satış yok.'} Faturalı / faturasız seçimi Satış ekranında yapılır; dokunarak sonradan da değiştirilebilir.</Empty>}
         </div>
       )}
 
@@ -271,7 +280,7 @@ export default function CustomerDetail() {
       )}
 
       <div className="sticky-bottom btn-row">
-        <button className="btn btn-primary" onClick={() => nav(`/islem?musteri=${id}`)}>Yeni İşlem</button>
+        <button className="btn btn-primary" onClick={() => nav(`/islem?tur=sale&musteri=${id}`)}>Satış Yap</button>
         <button className="btn btn-outline" onClick={() => setNoteOpen(true)}>Not Ekle</button>
       </div>
 

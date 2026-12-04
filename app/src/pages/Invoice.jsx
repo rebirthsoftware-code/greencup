@@ -12,8 +12,12 @@ export default function Invoice() {
   const c = t && state.customers.find((x) => x.id === t.customerId);
   if (!t || !c) return <div className="page"><PageHeader title="Fatura" /><Empty>Fatura bulunamadı.</Empty></div>;
   const items = txItems(t);
-  const kdvRate = state.settings.kdv || 0;
-  const kdv = Math.round(t.amount * kdvRate) / 100;
+  // KDV satışa eklendiyse tutar KDV dahildir; eklenmediyse fatura özetinde ayarlardaki oranla üstüne hesaplanır (eski davranış)
+  const kdvIncluded = t.kdvRate > 0;
+  const kdvRate = kdvIncluded ? t.kdvRate : (state.settings.kdv || 0);
+  const sub = kdvIncluded ? (t.subtotal ?? Math.round((t.amount / (1 + kdvRate / 100)) * 100) / 100) : t.amount;
+  const kdv = kdvIncluded ? Math.round((t.amount - sub) * 100) / 100 : Math.round(t.amount * kdvRate) / 100;
+  const grand = kdvIncluded ? t.amount : t.amount + kdv;
   const s = state.settings;
 
   return (
@@ -46,9 +50,9 @@ export default function Invoice() {
         </table>
       </div>
       <div className="card">
-        <div className="row pad"><span className="bold">Ara Toplam</span><span className="num">{fmtMoney(t.amount)}</span></div>
+        <div className="row pad"><span className="bold">Ara Toplam</span><span className="num">{fmtMoney(sub)}</span></div>
         <div className="row pad"><span className="muted">KDV (%{kdvRate})</span><span className="num">{fmtMoney(kdv)}</span></div>
-        <div className="row pad"><span className="bold" style={{ fontSize: 16 }}>Genel Toplam</span><span className="num" style={{ fontSize: 18 }}>{fmtMoney(t.amount + kdv)}</span></div>
+        <div className="row pad"><span className="bold" style={{ fontSize: 16 }}>Genel Toplam</span><span className="num" style={{ fontSize: 18 }}>{fmtMoney(grand)}</span></div>
       </div>
       {t.note && <div className="card small muted">Not: {t.note}</div>}
       <div className="card"><div className="card-title">Fatura Belgesi</div><Attachments items={t.attachments || []} onChange={(list) => setAttachments(t.id, list)} folder={`${(t.date || '').slice(0, 4)}/${t.id}`} /></div>
