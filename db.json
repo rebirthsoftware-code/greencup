@@ -867,6 +867,38 @@
  ],
  "transactions": [
   {
+   "id": "gisfpx2cmx977r86",
+   "customerId": "n0li5b5vmucp3ngk",
+   "type": "payment",
+   "date": "2026-12-04",
+   "amount": 2750,
+   "method": "nakit",
+   "saleId": "qlwcgzifmx977r7x",
+   "createdAt": "2026-12-04T16:29:01.973Z"
+  },
+  {
+   "id": "qlwcgzifmx977r7x",
+   "date": "2026-12-04",
+   "createdAt": "2026-12-04T16:29:01.973Z",
+   "customerId": "n0li5b5vmucp3ngk",
+   "type": "sale",
+   "items": [
+    {
+     "name": "Baskısız Pipet",
+     "unit": "adet",
+     "qty": 5000,
+     "unitPrice": 0.55,
+     "amount": 2750,
+     "custom": true
+    }
+   ],
+   "amount": 2750,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2026-12-04",
+   "method": "nakit"
+  },
+  {
    "id": "3uh7cknvmx7n2bx2",
    "date": "2026-12-03",
    "createdAt": "2026-12-03T14:17:10.358Z",
@@ -3527,7 +3559,7 @@
   }
  ],
  "cash": {
-  "nakit": 960,
+  "nakit": 3710,
   "acc-garanti-bbva": 4529.77,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 9465.01,
@@ -3544,6 +3576,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "7bbpno8emx977r86",
+   "date": "2026-12-04",
+   "type": "in",
+   "amount": 2750,
+   "title": "Tahsilat",
+   "account": "nakit",
+   "txId": "gisfpx2cmx977r86"
+  },
   {
    "id": "w7qwvqtxmx8xd8cj",
    "date": "2026-12-04",
