@@ -194,6 +194,19 @@
  ],
  "customers": [
   {
+   "id": "s71b9mx2mx8r2lfm",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-04T08:57:07.346Z",
+   "name": "Rize Çamlıhemşin Panayır",
+   "type": "Diğer",
+   "phone": "0 (535) 041 92 30",
+   "city": "Rize",
+   "district": "Çamlıhemşin",
+   "notes": "",
+   "address": "Panayır",
+   "updatedAt": "2026-12-04T08:57:07.347Z"
+  },
+  {
    "id": "2hqu3aaqmwt93btj",
    "color": "#0E6B3F",
    "createdAt": "2026-11-23T12:37:15.807Z",
