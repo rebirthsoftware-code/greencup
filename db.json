@@ -867,6 +867,32 @@
  ],
  "transactions": [
   {
+   "id": "whyjcehumx9gp7tp",
+   "date": "2026-12-04",
+   "createdAt": "2026-12-04T20:54:33.195Z",
+   "customerId": "ctf5htz2mucodty7",
+   "type": "sale",
+   "items": [
+    {
+     "name": "14oz Doublewall Baskılı Yılbaşı",
+     "unit": "adet",
+     "qty": 1000,
+     "unitPrice": 6.52,
+     "amount": 6520,
+     "custom": true
+    }
+   ],
+   "amount": 7824,
+   "kdvRate": 20,
+   "subtotal": 6520,
+   "kdv": 1304,
+   "invoiced": true,
+   "payment": "vadeli",
+   "dueDate": "2026-12-11",
+   "method": "nakit",
+   "invoiceNo": "2026/0006"
+  },
+  {
    "id": "6gke5bppmx97gau9",
    "date": "2026-12-04",
    "createdAt": "2026-12-04T16:35:40.641Z",
@@ -9500,7 +9526,7 @@
   "kdv": 20,
   "overdueDays": 5,
   "defaultDueDays": 15,
-  "invoiceSeq": 6,
+  "invoiceSeq": 7,
   "updatedAt": "2026-09-17T17:32:38.110Z"
  }
 }
