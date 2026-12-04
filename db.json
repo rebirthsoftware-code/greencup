@@ -194,6 +194,19 @@
  ],
  "customers": [
   {
+   "id": "6ya2mvbxmx926zd6",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-04T14:08:27.796Z",
+   "name": "Ruğ Cafe",
+   "type": "Cafe & Restaurant",
+   "phone": "0 (533) 710 49 42",
+   "city": "Zonguldak ",
+   "district": "Devrek",
+   "notes": "",
+   "address": "Cadde",
+   "updatedAt": "2026-12-04T14:08:27.796Z"
+  },
+  {
    "id": "s71b9mx2mx8r2lfm",
    "color": "#0E6B3F",
    "createdAt": "2026-12-04T08:57:07.346Z",
