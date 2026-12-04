@@ -3560,7 +3560,7 @@
  ],
  "cash": {
   "nakit": 3220,
-  "acc-garanti-bbva": 4529.77,
+  "acc-garanti-bbva": 2499.77,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 9465.01,
   "acc-kuveyt-turk-kk": 119.15,
@@ -3576,6 +3576,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "zo6usshkmx97eelj",
+   "date": "2026-12-04",
+   "createdAt": "2026-12-04T16:34:12.199Z",
+   "type": "out",
+   "account": "acc-garanti-bbva",
+   "amount": 2030,
+   "title": "Takla zararı"
+  },
   {
    "id": "jy5r96a6mx979wz5",
    "date": "2026-12-04",
