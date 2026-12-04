@@ -5,9 +5,12 @@ import { goodsByCustomer } from '../store/selectors';
 import { fmtNum, fmtPrice, fmtDate, parseMoney, toInput, today } from '../utils/format';
 import { PageHeader, Avatar, Empty, Sheet, DangerButton, useToast, Tabs, MoneyInput } from '../components/ui';
 import GoodsSheet, { MoveToCustomerSheet } from '../components/GoodsSheets';
+import { CATEGORIES, SUB_OPTIONS, productCategory, parentOf, subLabel } from '../store/categories';
 import * as Ic from '../components/Icons';
 
-const EMPTY_FORM = { name: '', stock: '', price: '', minStock: '', unit: 'adet' };
+const EMPTY_FORM = { name: '', stock: '', price: '', minStock: '', unit: 'adet', category: 'bardak-sicak' };
+const CAT_ICON = { bardak: Ic.Cup, kapak: Ic.Box, yan: Ic.Note, diger: Ic.More };
+const isLow = (p) => (p.stock || 0) <= 0 || (p.minStock > 0 && (p.stock || 0) <= p.minStock);
 
 export default function Stock() {
   const { state, addProduct, updateProduct, deleteProduct } = useStore();
@@ -19,6 +22,7 @@ export default function Stock() {
   const [move, setMove] = useState(null); // ürün → müşteri malına taşı
   const [goods, setGoods] = useState(null); // null | { kind, entry|null }
   const [form, setForm] = useState(EMPTY_FORM);
+  const [cat, setCat] = useState(() => params.get('k') || null); // null = ana menü | 'bardak' | alt kategori anahtarı
 
   const ql = q.trim().toLocaleLowerCase('tr-TR');
   const has = (s) => !ql || (s || '').toLocaleLowerCase('tr-TR').includes(ql);
@@ -28,10 +32,17 @@ export default function Stock() {
   const usedIn = (id) => (id ? state.transactions.filter((t) => t.type === 'sale' && (t.items || []).some((i) => i.productId === id)).length : 0);
   const t0 = today();
 
-  const openNew = () => { setForm(EMPTY_FORM); setEdit('new'); };
-  const openEdit = (p) => { setForm({ name: p.name, stock: String(p.stock ?? ''), price: toInput(p.price ?? ''), minStock: String(p.minStock ?? ''), unit: p.unit || 'adet' }); setEdit(p); };
+  // Kategori menüsü: ana kategori → alt kategori → ürünler. Arama yapılırken tüm ürünler düz listelenir.
+  const parent = cat ? CATEGORIES.find((c) => c.key === cat) || CATEGORIES.find((c) => c.subs.some((s) => s.key === cat)) : null;
+  const sub = parent && parent.subs.some((s) => s.key === cat) ? cat : parent && parent.subs.length === 1 ? parent.subs[0].key : null;
+  const inSub = (k) => state.products.filter((p) => productCategory(p) === k);
+  const inParent = (c) => state.products.filter((p) => parentOf(productCategory(p)) === c.key);
+  const listed = ql ? products : sub ? inSub(sub) : [];
+  const openNew = () => { setForm({ ...EMPTY_FORM, category: sub || (parent ? parent.subs[0].key : EMPTY_FORM.category) }); setEdit('new'); };
+  const openEdit = (p) => { setForm({ name: p.name, stock: String(p.stock ?? ''), price: toInput(p.price ?? ''), minStock: String(p.minStock ?? ''), unit: p.unit || 'adet', category: productCategory(p) }); setEdit(p); };
+  const back = () => setCat(parent && sub && parent.subs.length > 1 ? parent.key : null);
   const save = () => {
-    const data = { name: form.name.trim(), stock: parseInt(form.stock || '0', 10), price: parseMoney(form.price), minStock: parseInt(form.minStock || '0', 10), unit: form.unit || 'adet' };
+    const data = { name: form.name.trim(), stock: parseInt(form.stock || '0', 10), price: parseMoney(form.price), minStock: parseInt(form.minStock || '0', 10), unit: form.unit || 'adet', category: form.category || 'diger' };
     if (!data.name) return toast('Ürün adı girin');
     if (edit === 'new') { addProduct(data); toast('Ürün eklendi'); } else { updateProduct(edit.id, data); toast('Ürün güncellendi'); }
     setEdit(null);
@@ -46,16 +57,60 @@ export default function Stock() {
       <Tabs value={tab} onChange={setTab} items={['Stoğum', 'Müşteri Malları', 'Üretimde']} />
       <div className="search"><Ic.Search size={18} /><input placeholder={tab === 0 ? 'Ürün ara...' : 'Müşteri veya ürün ara...'} value={q} onChange={(e) => setQ(e.target.value)} /></div>
 
-      {tab === 0 && (
+      {tab === 0 && !ql && !cat && (
+        <div className="cat-grid">
+          {CATEGORIES.filter((c) => c.key !== 'diger' || inParent(c).length > 0).map((c) => {
+            const list = inParent(c); const Icon = CAT_ICON[c.key] || Ic.Box; const low = list.filter(isLow).length;
+            return (
+              <button key={c.key} className="cat-tile" onClick={() => setCat(c.subs.length > 1 ? c.key : c.subs[0].key)}>
+                <span className="cat-ic"><Icon size={22} /></span>
+                <span className="cat-name">{c.label}</span>
+                <span className="cat-sub">{list.length} ürün · {fmtNum(list.reduce((x, p) => x + (p.stock || 0), 0))} birim</span>
+                {low > 0 && <span className="badge badge--takipte">{low} azalan</span>}
+                <Ic.ChevronRight size={18} className="muted cat-chev" />
+              </button>
+            );
+          })}
+          {state.products.length === 0 && <Empty>Henüz ürün yok. Bir kategoriye girip <b>+</b> ile ekleyin.</Empty>}
+        </div>
+      )}
+
+      {tab === 0 && !ql && cat && (
+        <div className="crumbs">
+          <button onClick={() => setCat(null)}>Stoğum</button>
+          {parent && parent.subs.length > 1 && <><Ic.ChevronRight size={14} /><button onClick={() => setCat(parent.key)} className={sub ? '' : 'on'}>{parent.label}</button></>}
+          {sub && <><Ic.ChevronRight size={14} /><span className="on">{subLabel(sub)}</span></>}
+        </div>
+      )}
+
+      {tab === 0 && !ql && parent && !sub && (
+        <div className="cat-grid">
+          {parent.subs.map((sc) => {
+            const list = inSub(sc.key); const low = list.filter(isLow).length;
+            return (
+              <button key={sc.key} className="cat-tile" onClick={() => setCat(sc.key)}>
+                <span className={`cat-ic ${sc.key.endsWith('soguk') ? 'cold' : 'hot'}`}>{sc.key.endsWith('soguk') ? '❄︎' : '♨︎'}</span>
+                <span className="cat-name">{sc.label}</span>
+                <span className="cat-sub">{list.length} ürün · {fmtNum(list.reduce((x, p) => x + (p.stock || 0), 0))} birim</span>
+                {low > 0 && <span className="badge badge--takipte">{low} azalan</span>}
+                <Ic.ChevronRight size={18} className="muted cat-chev" />
+              </button>
+            );
+          })}
+          <button className="btn btn-ghost btn-sm" onClick={back}><Ic.ChevronLeft size={16} /> Geri</button>
+        </div>
+      )}
+
+      {tab === 0 && (ql || sub) && (
         <div className="card" style={{ padding: '4px 10px' }}>
           <table className="table">
             <thead><tr><th>Ürün</th><th>Mevcut</th><th>Birim ₺</th></tr></thead>
             <tbody>
-              {products.map((p) => {
-                const low = (p.stock || 0) <= 0 || (p.minStock > 0 && (p.stock || 0) <= p.minStock);
+              {listed.map((p) => {
+                const low = isLow(p);
                 return (
                   <tr key={p.id} onClick={() => openEdit(p)}>
-                    <td className="name"><Ic.Cup size={16} className="muted" />{p.name}{low && <span className="badge badge--takipte" style={{ marginLeft: 6 }}>{(p.stock || 0) <= 0 ? 'Yok' : 'Az'}</span>}</td>
+                    <td className="name"><Ic.Cup size={16} className="muted" /><span>{p.name}{ql && <span className="xs muted" style={{ display: 'block' }}>{subLabel(productCategory(p))}</span>}</span>{low && <span className="badge badge--takipte" style={{ marginLeft: 6 }}>{(p.stock || 0) <= 0 ? 'Yok' : 'Az'}</span>}</td>
                     <td className="bold">{fmtNum(p.stock)} <span className="xs muted">{p.unit}</span></td>
                     <td className="muted">{p.price ? fmtPrice(p.price) : '-'}</td>
                   </tr>
@@ -63,8 +118,8 @@ export default function Stock() {
               })}
             </tbody>
           </table>
-          {products.length === 0 && <Empty>{state.products.length === 0 ? <>Henüz ürün yok. Sağ üstteki <b>+</b> ile ekleyin.</> : 'Ürün bulunamadı.'}</Empty>}
-          {products.length > 0 && <div className="xs muted" style={{ padding: '8px 4px' }}>Yalnızca sizin satılabilir stoğunuz. Müşterilere ait mallar "Müşteri Malları" ve "Üretimde" sekmelerinde ayrı tutulur. Düzenlemek için satıra dokunun.</div>}
+          {listed.length === 0 && <Empty>{ql ? 'Ürün bulunamadı.' : <>Bu bölümde ürün yok. Sağ üstteki <b>+</b> ile ekleyin.</>}</Empty>}
+          {!ql && <div className="btn-row" style={{ padding: '8px 0 4px' }}><button className="btn btn-ghost btn-sm" onClick={back}><Ic.ChevronLeft size={16} /> Geri</button><button className="btn btn-primary btn-sm" style={{ boxShadow: 'none' }} onClick={openNew}><Ic.Plus size={16} /> {subLabel(sub)} ekle</button></div>}
         </div>
       )}
 
@@ -105,7 +160,8 @@ export default function Stock() {
       )}
 
       <Sheet open={!!edit} onClose={() => setEdit(null)} title={edit === 'new' ? 'Yeni Ürün' : 'Ürünü Düzenle'}>
-        <div className="field"><label>Ürün Adı</label><div className="input"><input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="14oz PET" /></div></div>
+        <div className="field"><label>Bölüm</label><div className="input"><select value={form.category} onChange={(e) => setForm({ ...form, category: e.target.value })}>{SUB_OPTIONS.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}</select></div></div>
+        <div className="field"><label>Ürün Adı</label><div className="input"><input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="14oz Doublewall" /></div></div>
         <div className="grid-2">
           <div className="field"><label>Mevcut Stok</label><div className="input"><input inputMode="numeric" value={form.stock} onChange={(e) => setForm({ ...form, stock: e.target.value.replace(/\D/g, '') })} /></div></div>
           <div className="field"><label>Birim</label><div className="input"><select value={form.unit} onChange={(e) => setForm({ ...form, unit: e.target.value })}>{['adet', 'koli', 'paket', 'kg'].map((u) => <option key={u}>{u}</option>)}</select></div></div>

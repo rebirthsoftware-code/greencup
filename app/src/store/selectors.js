@@ -193,7 +193,7 @@ export function periodSummary(state, from, to) {
 }
 
 export const STATUS_LABEL = { gecikmis: 'Gecikmiş', takipte: 'Takipte', aktif: 'Aktif' };
-export const TX_TITLE = { sale: 'Mal Verildi', debt: 'Borç Kaydı', payment: 'Tahsilat', visit: 'Ziyaret', note: 'Not' };
+export const TX_TITLE = { sale: 'Satış', debt: 'Borç Kaydı', payment: 'Tahsilat', visit: 'Ziyaret', note: 'Not' };
 /** Hareket başlığı (müşteri malı teslimi ayrı adlandırılır). */
 export const txTitle = (t) => (t.fromReserve ? 'Müşteri Malı Teslim' : TX_TITLE[t.type] || t.type);
 export const PAYMENT_LABEL = { vadeli: 'Vadeli', pesin: 'Peşin', kismi: 'Kısmi' };

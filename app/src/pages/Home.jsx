@@ -107,7 +107,7 @@ export default function Home() {
       <Section title="Hızlı İşlemler">
         <div className="grid-3">
           <Quick to="/musteriler/yeni" icon={Ic.UserPlus} label="Yeni Müşteri" />
-          <Quick to="/islem?tur=sale" icon={Ic.Truck} label="Mal Ver" tone="blue" />
+          <Quick to="/islem?tur=sale" icon={Ic.Truck} label="Satış" tone="blue" />
           <Quick to="/islem?tur=payment" icon={Ic.Cash} label="Tahsilat Gir" tone="gold" />
         </div>
         <div className="grid-2" style={{ marginTop: 10 }}>

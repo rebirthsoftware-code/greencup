@@ -13,10 +13,10 @@ import * as Ic from '../components/Icons';
 import { cleanItem, itemOk } from '../utils/format';
 
 const TYPES = [
-  { value: 'sale', label: 'Mal Ver' }, { value: 'debt', label: 'Borç Ekle' }, { value: 'payment', label: 'Tahsilat' }, { value: 'visit', label: 'Ziyaret' },
+  { value: 'sale', label: 'Satış' }, { value: 'debt', label: 'Borç Ekle' }, { value: 'payment', label: 'Tahsilat' }, { value: 'visit', label: 'Ziyaret' },
 ];
 const CUSTOM = '__custom';
-const TITLES = { sale: 'Mal Ver / Yeni İşlem', debt: 'Borç Ekle', payment: 'Tahsilat Gir', visit: 'Ziyaret Kaydı' };
+const TITLES = { sale: 'Satış', debt: 'Borç Ekle', payment: 'Tahsilat Gir', visit: 'Ziyaret Kaydı' };
 
 /** Çok ürünlü satır düzenleyici (yeni işlem ve düzenleme ekranlarında ortak). */
 export function ItemsEditor({ items, onChange, products }) {
@@ -87,6 +87,8 @@ export default function NewTransaction() {
   });
   const [amount, setAmount] = useState('');
   const [invoiced, setInvoiced] = useState(params.get('fatura') === '1');
+  const [withKdv, setWithKdv] = useState(false);
+  const kdvRate = state.settings.kdv || 20;
   const [payment, setPayment] = useState('vadeli');
   const [paidNow, setPaidNow] = useState('');
   const accounts = sortedAccounts(state);
@@ -102,7 +104,9 @@ export default function NewTransaction() {
   const customerOpts = useMemo(() => state.customers.map((c) => ({ value: c.id, label: c.name, c })), [state.customers]);
 
   const validItems = items.filter(itemOk).map((i) => (i.custom ? { ...i, name: i.name.trim() } : i));
-  const total = validItems.reduce((a, i) => a + i.amount, 0);
+  const subtotal = validItems.reduce((a, i) => a + i.amount, 0);
+  const kdvAmount = withKdv ? Math.round(subtotal * kdvRate) / 100 : 0;
+  const total = Math.round((subtotal + kdvAmount) * 100) / 100;
   const amountN = type === 'sale' ? total : parseMoney(amount);
   const paidNowN = parseMoney(paidNow);
 
@@ -125,7 +129,7 @@ export default function NewTransaction() {
     const base = { customerId, date, note: note.trim() || undefined };
     if (type === 'sale') {
       const id = uid();
-      addTransaction({ ...base, id, type: 'sale', items: validItems.map(cleanItem), amount: amountN, invoiced, payment,
+      addTransaction({ ...base, id, type: 'sale', items: validItems.map(cleanItem), amount: amountN, ...(withKdv ? { kdvRate, subtotal, kdv: kdvAmount } : {}), invoiced, payment,
         dueDate: payment === 'pesin' ? date : dueDate, paidNow: payment === 'kismi' ? paidNowN : undefined, method });
       if (pending.length && sync?.enabled) {
         setSaving(true);
@@ -163,7 +167,12 @@ export default function NewTransaction() {
           <>
             <ItemsEditor items={items} onChange={setItems} products={state.products} />
             <div className="xs muted" style={{ marginTop: -6, marginBottom: 12 }}>Depoda olmayan bir mal için satırda "Depoda yok / listede yok…" seçip adını yazın; stok etkilenmez, cariye normal satış olarak işlenir.</div>
-            <div className="card row" style={{ marginBottom: 16 }}><span className="bold">Toplam</span><span className="num" style={{ fontSize: 18 }}>{fmtMoney(total)}</span></div>
+            <div className="card" style={{ marginBottom: 16 }}>
+              {withKdv && <div className="row pad small"><span className="muted">Ara Toplam</span><span className="num">{fmtMoney(subtotal)}</span></div>}
+              {withKdv && <div className="row pad small"><span className="muted">KDV (%{kdvRate})</span><span className="num">{fmtMoney(kdvAmount)}</span></div>}
+              <div className="row pad"><span className="bold">{withKdv ? 'Genel Toplam' : 'Toplam'}</span><span className="num" style={{ fontSize: 18 }}>{fmtMoney(total)}</span></div>
+              <button type="button" className={`btn btn-sm ${withKdv ? 'btn-primary' : 'btn-outline'}`} style={{ marginTop: 8, boxShadow: 'none' }} onClick={() => setWithKdv(!withKdv)} disabled={subtotal <= 0}>{withKdv ? `✓ %${kdvRate} KDV eklendi (kaldır)` : `+ %${kdvRate} KDV ekle`}</button>
+            </div>
             <div className="field"><label>Fatura Durumu</label>
               <Segmented value={invoiced ? 'f' : 'nf'} onChange={(v) => setInvoiced(v === 'f')} options={[{ value: 'f', label: 'Faturalı' }, { value: 'nf', label: 'Faturasız' }]} light /></div>
             <div className="field"><label>Ödeme Durumu</label>
