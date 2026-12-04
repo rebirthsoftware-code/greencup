@@ -194,6 +194,19 @@
  ],
  "customers": [
   {
+   "id": "vv7s8w6umx93hqiy",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-04T14:44:49.180Z",
+   "name": "Egina Ocakbaşı",
+   "type": "Restaurant",
+   "phone": "+90 (507) 958 60 93",
+   "city": "Zonguldak ",
+   "district": "Çaycuma",
+   "notes": "",
+   "address": "SEKA’ya gelmeden sağ",
+   "updatedAt": "2026-12-04T14:44:49.180Z"
+  },
+  {
    "id": "sb9sbezbmx92fml2",
    "color": "#0E6B3F",
    "createdAt": "2026-12-04T14:15:11.133Z",
