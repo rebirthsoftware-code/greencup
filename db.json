@@ -3475,7 +3475,7 @@
   }
  ],
  "cash": {
-  "nakit": 1020,
+  "nakit": 960,
   "acc-garanti-bbva": 4529.77,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 9465.01,
@@ -3492,6 +3492,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "w7qwvqtxmx8xd8cj",
+   "date": "2026-12-04",
+   "createdAt": "2026-12-04T11:53:21.283Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 60,
+   "title": "Otopark"
+  },
   {
    "id": "3a6ice97mx8l2cb0",
    "date": "2026-12-04",
