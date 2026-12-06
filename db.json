@@ -3680,7 +3680,7 @@
   "acc-kuveyt-turk": 0,
   "acc-kuveyt-turk-kk": 119.15,
   "acc-ziraat-bankasi": 0,
-  "acc-ziraat-bankasi-kk": 882.75,
+  "acc-ziraat-bankasi-kk": 382.75,
   "acc-sekerbank": 0,
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
@@ -3691,6 +3691,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "b4s0v7rzmxc7oz5q",
+   "date": "2026-12-06",
+   "createdAt": "2026-12-06T19:05:43.934Z",
+   "type": "out",
+   "account": "acc-ziraat-bankasi-kk",
+   "amount": 500,
+   "title": "Brew"
+  },
   {
    "id": "7zm8xzljmxc2clts",
    "date": "2026-12-06",
