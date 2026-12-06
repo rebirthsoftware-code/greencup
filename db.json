@@ -3677,7 +3677,7 @@
   "nakit": 2320,
   "acc-garanti-bbva": 606.92,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 30901.5,
+  "acc-kuveyt-turk": 1901.5,
   "acc-kuveyt-turk-kk": 119.15,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 882.75,
@@ -3691,6 +3691,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "strkr01ymxbjfxww",
+   "date": "2026-12-06",
+   "createdAt": "2026-12-06T07:46:51.632Z",
+   "type": "out",
+   "account": "acc-kuveyt-turk",
+   "amount": 29000,
+   "title": "Nihat abi"
+  },
   {
    "id": "vk5tv70jmxahsu6n",
    "date": "2026-12-05",
