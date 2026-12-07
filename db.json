@@ -3680,7 +3680,7 @@
   "acc-kuveyt-turk": 0,
   "acc-kuveyt-turk-kk": 119.15,
   "acc-ziraat-bankasi": 0,
-  "acc-ziraat-bankasi-kk": 382.75,
+  "acc-ziraat-bankasi-kk": 259.75,
   "acc-sekerbank": 0,
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
@@ -3691,6 +3691,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "vtu1lybxmxd6bv2f",
+   "date": "2026-12-07",
+   "createdAt": "2026-12-07T11:15:18.664Z",
+   "type": "out",
+   "account": "acc-ziraat-bankasi-kk",
+   "amount": 123,
+   "title": "Sigara"
+  },
   {
    "id": "3goib30wmxcx7siy",
    "date": "2026-12-07",
