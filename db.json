@@ -3701,7 +3701,7 @@
   }
  ],
  "cash": {
-  "nakit": 4225,
+  "nakit": 3910,
   "acc-garanti-bbva": 668.42,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 14240,
@@ -3718,6 +3718,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "8s56tno3mxdi3imn",
+   "date": "2026-12-07",
+   "createdAt": "2026-12-07T16:44:44.687Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 315,
+   "title": "Market"
+  },
   {
    "id": "91ip0xr7mxdho2n1",
    "date": "2026-12-07",
