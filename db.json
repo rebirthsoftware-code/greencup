@@ -3701,7 +3701,7 @@
   }
  ],
  "cash": {
-  "nakit": 2545,
+  "nakit": 1895,
   "acc-garanti-bbva": 668.42,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 12975,
@@ -3718,6 +3718,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "o3ktftykmxet0o8y",
+   "date": "2026-12-08",
+   "createdAt": "2026-12-08T14:38:13.954Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 650,
+   "title": "Isıtıcı"
+  },
   {
    "id": "umlewsp6mxet0h8a",
    "date": "2026-12-08",
