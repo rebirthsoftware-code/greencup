@@ -194,6 +194,19 @@
  ],
  "customers": [
   {
+   "id": "979rurzlmxg8s854",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-09T14:47:19.884Z",
+   "name": "Goldbeans Nedai KAYA",
+   "type": "Cafe & Restaurant",
+   "phone": "0 (533) 033 11 44",
+   "city": "Bartın ",
+   "district": "Merkez",
+   "notes": "",
+   "address": "Colombia ",
+   "updatedAt": "2026-12-09T14:47:19.884Z"
+  },
+  {
    "id": "xyh13i6kmx947hk5",
    "color": "#0E6B3F",
    "createdAt": "2026-12-04T15:04:50.609Z",
