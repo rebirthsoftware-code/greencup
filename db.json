@@ -3704,7 +3704,7 @@
   "nakit": 1495,
   "acc-garanti-bbva": 668.42,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 12478,
+  "acc-kuveyt-turk": 11478,
   "acc-kuveyt-turk-kk": 119.15,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 259.75,
@@ -3718,6 +3718,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "r8fqdowbmxfz9o1e",
+   "date": "2026-12-09",
+   "createdAt": "2026-12-09T10:20:57.458Z",
+   "type": "out",
+   "account": "acc-kuveyt-turk",
+   "amount": 1000,
+   "title": "Yemek"
+  },
   {
    "id": "4k5iv2xsmxfufnfy",
    "date": "2026-12-09",
