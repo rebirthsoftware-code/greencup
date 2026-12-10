@@ -3707,7 +3707,7 @@
   "nakit": 1245,
   "acc-garanti-bbva": 668.42,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 11478,
+  "acc-kuveyt-turk": 11350,
   "acc-kuveyt-turk-kk": 119.15,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 259.75,
@@ -3721,6 +3721,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "eabmlwdgmxhamxb8",
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:26:57.957Z",
+   "type": "out",
+   "account": "acc-kuveyt-turk",
+   "amount": 128,
+   "title": "Hastane"
+  },
   {
    "id": "c20grb47mxhalpux",
    "date": "2026-12-10",
