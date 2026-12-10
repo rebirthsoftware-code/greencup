@@ -194,6 +194,18 @@
  ],
  "customers": [
   {
+   "id": "6wpnoqg4mxhpkqoi",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-10T15:25:10.299Z",
+   "name": "Nida Cafe",
+   "type": "Cafe & Restaurant",
+   "phone": "‪+90 539 260 50 46‬",
+   "city": "Zonguldak ",
+   "district": "Devrek",
+   "notes": "",
+   "updatedAt": "2026-12-10T15:25:10.299Z"
+  },
+  {
    "id": "979rurzlmxg8s854",
    "color": "#0E6B3F",
    "createdAt": "2026-12-09T14:47:19.884Z",
