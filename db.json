@@ -880,6 +880,40 @@
  ],
  "transactions": [
   {
+   "id": "6gaett9rmxhcrodn",
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T09:26:38.905Z",
+   "customerId": "eley9558mupk27u4",
+   "type": "sale",
+   "items": [
+    {
+     "name": "14oz Doublewall Yılbaşı",
+     "unit": "adet",
+     "qty": 1000,
+     "unitPrice": 5.25,
+     "amount": 5250,
+     "custom": true
+    },
+    {
+     "name": "90mm sıcak kapak",
+     "unit": "adet",
+     "qty": 1000,
+     "unitPrice": 1.12,
+     "amount": 1120,
+     "custom": true
+    }
+   ],
+   "amount": 7644,
+   "kdvRate": 20,
+   "subtotal": 6370,
+   "kdv": 1274,
+   "invoiced": true,
+   "payment": "vadeli",
+   "dueDate": "2026-12-31",
+   "method": "nakit",
+   "invoiceNo": "2026/0008"
+  },
+  {
    "id": "bj129c3nmxdho2n0",
    "date": "2026-12-07",
    "createdAt": "2026-12-07T16:32:44.125Z",
@@ -9901,7 +9935,7 @@
   "kdv": 20,
   "overdueDays": 5,
   "defaultDueDays": 15,
-  "invoiceSeq": 8,
+  "invoiceSeq": 9,
   "updatedAt": "2026-09-17T17:32:38.110Z"
  }
 }
