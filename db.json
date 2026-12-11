@@ -3753,7 +3753,7 @@
   "nakit": 150,
   "acc-garanti-bbva": 253.42,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 10745,
+  "acc-kuveyt-turk": 10170,
   "acc-kuveyt-turk-kk": 119.15,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 259.75,
@@ -3767,6 +3767,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "wr7t6v4rmxib8a08",
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T01:31:20.360Z",
+   "type": "out",
+   "account": "acc-kuveyt-turk",
+   "amount": 575,
+   "title": "Brew"
+  },
   {
    "id": "l2b05r84mxhpfqnx",
    "date": "2026-12-10",
