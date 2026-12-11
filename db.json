@@ -892,6 +892,15 @@
  ],
  "transactions": [
   {
+   "id": "s8u82o0gmxj7bwk7",
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T16:29:57.271Z",
+   "customerId": "ctf5htz2mucodty7",
+   "type": "payment",
+   "amount": 7824,
+   "method": "acc-kuveyt-turk"
+  },
+  {
    "id": "ebplry7amxiw2mlo",
    "date": "2026-12-11",
    "createdAt": "2026-12-11T11:14:48.684Z",
@@ -3762,7 +3771,7 @@
   "nakit": 5965,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 3576,
+  "acc-kuveyt-turk": 11400,
   "acc-kuveyt-turk-kk": 9.15,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 9.75,
@@ -3849,15 +3858,6 @@
    "title": "Kahve"
   },
   {
-   "id": "joe4mq42mxiw2mlo",
-   "date": "2026-12-11",
-   "type": "in",
-   "amount": 8500,
-   "title": "Tahsilat",
-   "account": "acc-kuveyt-turk",
-   "txId": "ebplry7amxiw2mlo"
-  },
-  {
    "id": "yqgki7kumxivnm1r",
    "date": "2026-12-11",
    "createdAt": "2026-12-11T11:03:08.129Z",
@@ -3912,6 +3912,24 @@
    "account": "acc-kuveyt-turk",
    "amount": 575,
    "title": "Brew"
+  },
+  {
+   "id": "joe4mq42mxiw2mlo",
+   "date": "2026-12-11",
+   "type": "in",
+   "amount": 8500,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "ebplry7amxiw2mlo"
+  },
+  {
+   "id": "3hqjzp4imxj7bwk7",
+   "date": "2026-12-11",
+   "type": "in",
+   "amount": 7824,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "s8u82o0gmxj7bwk7"
   },
   {
    "id": "l2b05r84mxhpfqnx",
@@ -4067,6 +4085,25 @@
    "title": "Market"
   },
   {
+   "id": "vtu1lybxmxd6bv2f",
+   "date": "2026-12-07",
+   "createdAt": "2026-12-07T11:15:18.664Z",
+   "type": "out",
+   "account": "acc-ziraat-bankasi-kk",
+   "amount": 123,
+   "title": "Sigara"
+  },
+  {
+   "id": "3goib30wmxcx7siy",
+   "date": "2026-12-07",
+   "createdAt": "2026-12-07T07:00:12.202Z",
+   "type": "out",
+   "amount": 140,
+   "account": "nakit",
+   "title": "Bakiye düzeltme",
+   "adjust": true
+  },
+  {
    "id": "91ip0xr7mxdho2n1",
    "date": "2026-12-07",
    "type": "in",
@@ -4092,25 +4129,6 @@
    "title": "Tahsilat",
    "account": "acc-kuveyt-turk",
    "txId": "0jcdk2immxde198u"
-  },
-  {
-   "id": "vtu1lybxmxd6bv2f",
-   "date": "2026-12-07",
-   "createdAt": "2026-12-07T11:15:18.664Z",
-   "type": "out",
-   "account": "acc-ziraat-bankasi-kk",
-   "amount": 123,
-   "title": "Sigara"
-  },
-  {
-   "id": "3goib30wmxcx7siy",
-   "date": "2026-12-07",
-   "createdAt": "2026-12-07T07:00:12.202Z",
-   "type": "out",
-   "amount": 140,
-   "account": "nakit",
-   "title": "Bakiye düzeltme",
-   "adjust": true
   },
   {
    "id": "b4s0v7rzmxc7oz5q",
@@ -4311,15 +4329,6 @@
    "createdAt": "2026-12-04T16:36:19.859Z"
   },
   {
-   "id": "m626j5mxmx97gaua",
-   "date": "2026-12-04",
-   "type": "in",
-   "amount": 15500,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "6gke5bppmx97gau9"
-  },
-  {
    "id": "zo6usshkmx97eelj",
    "date": "2026-12-04",
    "createdAt": "2026-12-04T16:34:12.199Z",
@@ -4347,15 +4356,6 @@
    "title": "Yemek"
   },
   {
-   "id": "7bbpno8emx977r86",
-   "date": "2026-12-04",
-   "type": "in",
-   "amount": 2750,
-   "title": "Tahsilat",
-   "account": "nakit",
-   "txId": "gisfpx2cmx977r86"
-  },
-  {
    "id": "w7qwvqtxmx8xd8cj",
    "date": "2026-12-04",
    "createdAt": "2026-12-04T11:53:21.283Z",
@@ -4372,6 +4372,24 @@
    "account": "nakit",
    "amount": 200,
    "title": "Çay"
+  },
+  {
+   "id": "m626j5mxmx97gaua",
+   "date": "2026-12-04",
+   "type": "in",
+   "amount": 15500,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "6gke5bppmx97gau9"
+  },
+  {
+   "id": "7bbpno8emx977r86",
+   "date": "2026-12-04",
+   "type": "in",
+   "amount": 2750,
+   "title": "Tahsilat",
+   "account": "nakit",
+   "txId": "gisfpx2cmx977r86"
   },
   {
    "id": "407du41nmx7z1bd9",
@@ -4419,15 +4437,6 @@
    "title": "Sueda"
   },
   {
-   "id": "3vkh8ccqmx7n2bx2",
-   "date": "2026-12-03",
-   "type": "in",
-   "amount": 15000,
-   "title": "Tahsilat",
-   "account": "acc-kuveyt-turk",
-   "txId": "3uh7cknvmx7n2bx2"
-  },
-  {
    "id": "5bsaoiujmx7eu1en",
    "date": "2026-12-03",
    "createdAt": "2026-12-03T10:26:46.559Z",
@@ -4473,6 +4482,15 @@
    "account": "acc-garanti-bbva",
    "transferId": "ojfya1aymx78ail9",
    "createdAt": "2026-12-03T07:23:38.013Z"
+  },
+  {
+   "id": "3vkh8ccqmx7n2bx2",
+   "date": "2026-12-03",
+   "type": "in",
+   "amount": 15000,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "3uh7cknvmx7n2bx2"
   },
   {
    "id": "bdxr85vxmx6gu4ns",
@@ -4592,15 +4610,6 @@
    "title": "Barış"
   },
   {
-   "id": "7fqliqsdmx4pb7uk",
-   "date": "2026-12-01",
-   "type": "in",
-   "amount": 5500,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "jhj9sbx9mx4pb7uk"
-  },
-  {
    "id": "wnjzfwpumx4os5ok",
    "date": "2026-12-01",
    "createdAt": "2026-12-01T12:41:56.421Z",
@@ -4653,6 +4662,15 @@
    "account": "acc-garanti-bbva",
    "amount": 97600,
    "title": "Veysel"
+  },
+  {
+   "id": "7fqliqsdmx4pb7uk",
+   "date": "2026-12-01",
+   "type": "in",
+   "amount": 5500,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "jhj9sbx9mx4pb7uk"
   },
   {
    "id": "bp9gadtdmx4mttce",
@@ -4829,15 +4847,6 @@
    "title": "Yağ"
   },
   {
-   "id": "btolmey9mwytv1e6",
-   "date": "2026-11-27",
-   "type": "in",
-   "amount": 5000,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "b1nuvxrxmwytv1e5"
-  },
-  {
    "id": "nnguiitrmwyjvjul",
    "date": "2026-11-27",
    "createdAt": "2026-11-27T05:37:59.613Z",
@@ -4845,6 +4854,15 @@
    "account": "acc-kuveyt-turk-kk",
    "amount": 390,
    "title": "Kahvaltı"
+  },
+  {
+   "id": "btolmey9mwytv1e6",
+   "date": "2026-11-27",
+   "type": "in",
+   "amount": 5000,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "b1nuvxrxmwytv1e5"
   },
   {
    "id": "ncwzz381mwxtvstz",
@@ -4884,15 +4902,6 @@
    "title": "Sanayi"
   },
   {
-   "id": "g2d6xeyomwxn4elg",
-   "date": "2026-11-26",
-   "type": "in",
-   "amount": 9500,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "7a2akfmpmwxn4elg"
-  },
-  {
    "id": "8ts9q7zimwxdcy79",
    "date": "2026-11-26",
    "createdAt": "2026-11-26T09:47:47.878Z",
@@ -4901,6 +4910,15 @@
    "account": "nakit",
    "title": "Bakiye düzeltme",
    "adjust": true
+  },
+  {
+   "id": "g2d6xeyomwxn4elg",
+   "date": "2026-11-26",
+   "type": "in",
+   "amount": 9500,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "7a2akfmpmwxn4elg"
   },
   {
    "id": "c1pleujmmwwdls0j",
@@ -5119,15 +5137,6 @@
    "title": "Kahve"
   },
   {
-   "id": "q9p5slsymwtcwnx2",
-   "date": "2026-11-23",
-   "type": "in",
-   "amount": 24000,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "l4zp1446mwtcwnx2"
-  },
-  {
    "id": "mi2z77yymwtb4nii",
    "date": "2026-11-23",
    "createdAt": "2026-11-23T13:34:16.842Z",
@@ -5155,15 +5164,6 @@
    "title": "Yıkama ve sigara"
   },
   {
-   "id": "v3op00zkmwt9516e",
-   "date": "2026-11-23",
-   "type": "in",
-   "amount": 896,
-   "title": "Tahsilat",
-   "account": "nakit",
-   "txId": "quo0d6xtmwt9516e"
-  },
-  {
    "id": "kx0iw3cxmwt56ovw",
    "date": "2026-11-23",
    "createdAt": "2026-11-23T10:47:54.236Z",
@@ -5171,6 +5171,24 @@
    "account": "acc-kuveyt-turk",
    "amount": 7661,
    "title": "Ziraat Kredi kartı ödeme"
+  },
+  {
+   "id": "q9p5slsymwtcwnx2",
+   "date": "2026-11-23",
+   "type": "in",
+   "amount": 24000,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "l4zp1446mwtcwnx2"
+  },
+  {
+   "id": "v3op00zkmwt9516e",
+   "date": "2026-11-23",
+   "type": "in",
+   "amount": 896,
+   "title": "Tahsilat",
+   "account": "nakit",
+   "txId": "quo0d6xtmwt9516e"
   },
   {
    "id": "rgsquz3fmws6c3d3",
