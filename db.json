@@ -3759,7 +3759,7 @@
   }
  ],
  "cash": {
-  "nakit": 6635,
+  "nakit": 6235,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 3576,
@@ -3776,6 +3776,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "rw92mfakmxj390t1",
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T14:35:44.341Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 400,
+   "title": "Cozy"
+  },
   {
    "id": "pd4xwy3rmxixc3pw",
    "date": "2026-12-11",
