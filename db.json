@@ -3771,7 +3771,7 @@
   "nakit": 5965,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 11400,
+  "acc-kuveyt-turk": 10465.5,
   "acc-kuveyt-turk-kk": 9.15,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 9.75,
@@ -3785,6 +3785,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "ehjp5uuqmxj7cs8k",
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T16:30:38.324Z",
+   "type": "out",
+   "account": "acc-kuveyt-turk",
+   "amount": 934.5,
+   "title": "Ceza"
+  },
   {
    "id": "k6t8ne10mxj63kxi",
    "date": "2026-12-11",
