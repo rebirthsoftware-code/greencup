@@ -3768,7 +3768,7 @@
   }
  ],
  "cash": {
-  "nakit": 3990,
+  "nakit": 3790,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 8678.75,
@@ -3785,6 +3785,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "dso7jk6vmxk6fszq",
+   "date": "2026-12-12",
+   "createdAt": "2026-12-12T08:52:45.830Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 200,
+   "title": "Arka stop"
+  },
   {
    "id": "j5g43ik1mxk6fm7b",
    "date": "2026-12-12",
