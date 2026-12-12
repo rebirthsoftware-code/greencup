@@ -3771,7 +3771,7 @@
   "nakit": 4640,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 10465.5,
+  "acc-kuveyt-turk": 8678.75,
   "acc-kuveyt-turk-kk": 9.15,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 9.75,
@@ -3785,6 +3785,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "39gvk45cmxk24qi3",
+   "date": "2026-12-12",
+   "createdAt": "2026-12-12T06:52:10.924Z",
+   "type": "out",
+   "account": "acc-kuveyt-turk",
+   "amount": 1786.75,
+   "title": "İnternet fatura ev dükkan"
+  },
   {
    "id": "0h56puldmxjf7iqn",
    "date": "2026-12-11",
