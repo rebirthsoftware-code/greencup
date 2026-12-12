@@ -3768,7 +3768,7 @@
   }
  ],
  "cash": {
-  "nakit": 4090,
+  "nakit": 3990,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 8678.75,
@@ -3785,6 +3785,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "j5g43ik1mxk6fm7b",
+   "date": "2026-12-12",
+   "createdAt": "2026-12-12T08:52:37.031Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 100,
+   "title": "Boyama"
+  },
   {
    "id": "r7ku5u4mmxk4ljv8",
    "date": "2026-12-12",
