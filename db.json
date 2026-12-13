@@ -3768,7 +3768,7 @@
   }
  ],
  "cash": {
-  "nakit": 2225,
+  "nakit": 1575,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 7288.75,
@@ -3785,6 +3785,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "cz33svz2mxlpatqt",
+   "date": "2026-12-13",
+   "createdAt": "2026-12-13T10:28:32.405Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 650,
+   "title": "Peynir"
+  },
   {
    "id": "qlxnuwl3mxkmrnn0",
    "date": "2026-12-12",
