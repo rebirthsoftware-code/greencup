@@ -194,6 +194,18 @@
  ],
  "customers": [
   {
+   "id": "hp414ty7mxn0ouc4",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-14T08:35:08.327Z",
+   "name": "Overthing Coffee",
+   "type": "Cafe & Restaurant",
+   "phone": "+90 543 100 16 77",
+   "city": "Zonguldak ",
+   "district": "Devrek",
+   "notes": "",
+   "updatedAt": "2026-12-14T08:35:08.327Z"
+  },
+  {
    "id": "6wpnoqg4mxhpkqoi",
    "color": "#0E6B3F",
    "createdAt": "2026-12-10T15:25:10.299Z",
