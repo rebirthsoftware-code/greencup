@@ -904,6 +904,32 @@
  ],
  "transactions": [
   {
+   "id": "fvfpvqagmxougc8x",
+   "date": "2026-12-15",
+   "createdAt": "2026-12-15T15:16:06.282Z",
+   "customerId": "979rurzlmxg8s854",
+   "type": "sale",
+   "items": [
+    {
+     "name": "14oz Doublewall yılbaşı",
+     "unit": "adet",
+     "qty": 2000,
+     "unitPrice": 5.25,
+     "amount": 10500,
+     "custom": true
+    }
+   ],
+   "amount": 12600,
+   "kdvRate": 20,
+   "subtotal": 10500,
+   "kdv": 2100,
+   "invoiced": true,
+   "payment": "vadeli",
+   "dueDate": "2026-12-29",
+   "method": "nakit",
+   "invoiceNo": "2026/0009"
+  },
+  {
    "id": "q560gxftmxouccy4",
    "customerId": "k0g0wjfsmub2ppuo",
    "type": "sale",
@@ -10603,7 +10629,7 @@
   "kdv": 20,
   "overdueDays": 5,
   "defaultDueDays": 15,
-  "invoiceSeq": 9,
+  "invoiceSeq": 10,
   "updatedAt": "2026-09-17T17:32:38.110Z"
  }
 }
