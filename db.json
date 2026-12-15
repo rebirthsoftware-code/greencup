@@ -904,6 +904,40 @@
  ],
  "transactions": [
   {
+   "id": "y6oej1dcmxp18voy",
+   "date": "2026-12-15",
+   "createdAt": "2026-12-15T18:26:15.544Z",
+   "customerId": "eley9558mupk27u4",
+   "type": "sale",
+   "items": [
+    {
+     "name": "Stick şeker",
+     "unit": "adet",
+     "qty": 4000,
+     "unitPrice": 0.4,
+     "amount": 1600,
+     "custom": true
+    },
+    {
+     "name": "Islak mendil",
+     "unit": "adet",
+     "qty": 6000,
+     "unitPrice": 0.95,
+     "amount": 5700,
+     "custom": true
+    }
+   ],
+   "amount": 8760,
+   "kdvRate": 20,
+   "subtotal": 7300,
+   "kdv": 1460,
+   "invoiced": true,
+   "payment": "vadeli",
+   "dueDate": "2026-12-29",
+   "method": "nakit",
+   "invoiceNo": "2026/0011"
+  },
+  {
    "id": "ul0lz01bmxouphyk",
    "date": "2026-12-15",
    "createdAt": "2026-12-15T15:23:13.586Z",
@@ -10663,7 +10697,7 @@
   "kdv": 20,
   "overdueDays": 5,
   "defaultDueDays": 15,
-  "invoiceSeq": 11,
+  "invoiceSeq": 12,
   "updatedAt": "2026-09-17T17:32:38.110Z"
  }
 }
