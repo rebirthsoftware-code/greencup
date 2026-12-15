@@ -904,6 +904,40 @@
  ],
  "transactions": [
   {
+   "id": "ul0lz01bmxouphyk",
+   "date": "2026-12-15",
+   "createdAt": "2026-12-15T15:23:13.586Z",
+   "customerId": "k0g0wjfsmub2ppuo",
+   "type": "sale",
+   "items": [
+    {
+     "name": "Şeker",
+     "unit": "adet",
+     "qty": 36000,
+     "unitPrice": 0.4,
+     "amount": 14400,
+     "custom": true
+    },
+    {
+     "name": "Islak mendil",
+     "unit": "adet",
+     "qty": 14000,
+     "unitPrice": 0.95,
+     "amount": 13300,
+     "custom": true
+    }
+   ],
+   "amount": 33240,
+   "kdvRate": 20,
+   "subtotal": 27700,
+   "kdv": 5540,
+   "invoiced": true,
+   "payment": "vadeli",
+   "dueDate": "2026-12-29",
+   "method": "nakit",
+   "invoiceNo": "2026/0010"
+  },
+  {
    "id": "fvfpvqagmxougc8x",
    "date": "2026-12-15",
    "createdAt": "2026-12-15T15:16:06.282Z",
@@ -10629,7 +10663,7 @@
   "kdv": 20,
   "overdueDays": 5,
   "defaultDueDays": 15,
-  "invoiceSeq": 10,
+  "invoiceSeq": 11,
   "updatedAt": "2026-09-17T17:32:38.110Z"
  }
 }
