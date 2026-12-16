@@ -904,6 +904,28 @@
  ],
  "transactions": [
   {
+   "id": "guzhpvv4mxq4or6m",
+   "customerId": "8bfqvphsmub2ok0d",
+   "type": "sale",
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T12:50:21.215Z",
+   "fromReserve": true,
+   "items": [
+    {
+     "name": "Stick Şeker",
+     "unit": "koli",
+     "qty": 3,
+     "unitPrice": 0,
+     "amount": 0
+    }
+   ],
+   "amount": 0,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2026-12-16",
+   "note": "Depodan teslim"
+  },
+  {
    "id": "btr36b1amxq4o82j",
    "date": "2026-12-16",
    "createdAt": "2026-12-16T12:49:56.449Z",
@@ -3533,8 +3555,8 @@
    "customerId": "8bfqvphsmub2ok0d",
    "name": "Stick Şeker",
    "unit": "koli",
-   "qty": 7,
-   "updatedAt": "2026-11-11T12:24:51.101Z"
+   "qty": 4,
+   "updatedAt": "2026-12-16T12:50:21.215Z"
   },
   {
    "id": "19kko08umv7uecqj",
