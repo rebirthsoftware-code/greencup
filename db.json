@@ -3982,7 +3982,7 @@
   "nakit": 7015,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 2963.25,
+  "acc-kuveyt-turk": 2374,
   "acc-kuveyt-turk-kk": 9.15,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 9.75,
@@ -3996,6 +3996,16 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "0p356gfwmxqa4xmn",
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T15:22:54.144Z",
+   "type": "out",
+   "amount": 589.25,
+   "account": "acc-kuveyt-turk",
+   "title": "Sayım farkı",
+   "adjust": true
+  },
   {
    "id": "1n48chjemxq5h8kz",
    "date": "2026-12-16",
