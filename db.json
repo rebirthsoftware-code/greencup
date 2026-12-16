@@ -3936,7 +3936,7 @@
   }
  ],
  "cash": {
-  "nakit": 5375,
+  "nakit": 5025,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 13963.25,
@@ -3953,6 +3953,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "a0q8kufjmxptb4uy",
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T07:31:49.978Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 350,
+   "title": "Kahvaltı"
+  },
   {
    "id": "hvmoo4smmxp5819r",
    "date": "2026-12-15",
