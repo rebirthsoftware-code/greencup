@@ -904,6 +904,28 @@
  ],
  "transactions": [
   {
+   "id": "btr36b1amxq4o82j",
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T12:49:56.449Z",
+   "customerId": "8bfqvphsmub2ok0d",
+   "type": "sale",
+   "items": [
+    {
+     "name": "14oz dw Yılbaşı",
+     "unit": "adet",
+     "qty": 1000,
+     "unitPrice": 5.5,
+     "amount": 5500,
+     "custom": true
+    }
+   ],
+   "amount": 5500,
+   "invoiced": false,
+   "payment": "vadeli",
+   "dueDate": "2026-12-30",
+   "method": "nakit"
+  },
+  {
    "id": "y6oej1dcmxp18voy",
    "date": "2026-12-15",
    "createdAt": "2026-12-15T18:26:15.544Z",
