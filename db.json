@@ -3988,10 +3988,10 @@
   }
  ],
  "cash": {
-  "nakit": 1995,
+  "nakit": 2595,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 977.62,
+  "acc-kuveyt-turk": 377.62,
   "acc-kuveyt-turk-kk": 9.15,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 9.75,
@@ -4005,6 +4005,26 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "g7ic1gn1mxressrw",
+   "date": "2026-12-17",
+   "type": "in",
+   "amount": 600,
+   "title": "Transfer: Kuveyt Türk → Nakit",
+   "account": "nakit",
+   "transferId": "iz7k3yw1mxressrw",
+   "createdAt": "2026-12-17T10:21:12.236Z"
+  },
+  {
+   "id": "7z4kxonrmxressrw",
+   "date": "2026-12-17",
+   "type": "out",
+   "amount": 600,
+   "title": "Transfer: Kuveyt Türk → Nakit",
+   "account": "acc-kuveyt-turk",
+   "transferId": "iz7k3yw1mxressrw",
+   "createdAt": "2026-12-17T10:21:12.236Z"
+  },
   {
    "id": "e0r6h6tgmxresjcm",
    "date": "2026-12-17",
