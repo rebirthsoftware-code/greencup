@@ -3998,7 +3998,7 @@
  ],
  "cash": {
   "nakit": 1710,
-  "acc-garanti-bbva": 9358.42,
+  "acc-garanti-bbva": 8858.42,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 377.62,
   "acc-kuveyt-turk-kk": 9.15,
@@ -4014,6 +4014,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "ves9c64nmxrytmdd",
+   "date": "2026-12-17",
+   "createdAt": "2026-12-17T19:41:42.914Z",
+   "type": "out",
+   "account": "acc-garanti-bbva",
+   "amount": 500,
+   "title": "Sueda"
+  },
   {
    "id": "dr2poqd3mxrysgdf",
    "date": "2026-12-17",
