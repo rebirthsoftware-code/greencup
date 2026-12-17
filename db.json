@@ -3988,7 +3988,7 @@
   }
  ],
  "cash": {
-  "nakit": 2070,
+  "nakit": 1995,
   "acc-garanti-bbva": 3.42,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 4177.62,
@@ -4005,6 +4005,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "9la213n2mxrdstch",
+   "date": "2026-12-17",
+   "createdAt": "2026-12-17T09:53:13.361Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 75,
+   "title": "Boya"
+  },
   {
    "id": "yd951e08mxrdsou2",
    "date": "2026-12-17",
