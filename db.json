@@ -904,6 +904,38 @@
  ],
  "transactions": [
   {
+   "id": "u2ay1ewhmxt0bduw",
+   "customerId": "6ya2mvbxmx926zd6",
+   "type": "payment",
+   "date": "2026-12-18",
+   "amount": 6400,
+   "method": "acc-garanti-bbva",
+   "saleId": "pvy8mfy3mxt0bdup",
+   "createdAt": "2026-12-18T13:11:17.479Z"
+  },
+  {
+   "id": "pvy8mfy3mxt0bdup",
+   "date": "2026-12-18",
+   "createdAt": "2026-12-18T13:11:17.479Z",
+   "customerId": "6ya2mvbxmx926zd6",
+   "type": "sale",
+   "items": [
+    {
+     "name": "14oz Doublewall Yılbaşı",
+     "unit": "adet",
+     "qty": 1000,
+     "unitPrice": 6.4,
+     "amount": 6400,
+     "custom": true
+    }
+   ],
+   "amount": 6400,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2026-12-18",
+   "method": "acc-garanti-bbva"
+  },
+  {
    "id": "736bli26mxrfucvc",
    "date": "2026-12-17",
    "createdAt": "2026-12-17T10:50:24.552Z",
@@ -3998,7 +4030,7 @@
  ],
  "cash": {
   "nakit": 645,
-  "acc-garanti-bbva": 8966.36,
+  "acc-garanti-bbva": 15366.36,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 80.43,
   "acc-kuveyt-turk-kk": 9.15,
@@ -4014,6 +4046,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "q1hki65xmxt0bduw",
+   "date": "2026-12-18",
+   "type": "in",
+   "amount": 6400,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "u2ay1ewhmxt0bduw"
+  },
   {
    "id": "42ea9f9vmxsyodse",
    "date": "2026-12-18",
