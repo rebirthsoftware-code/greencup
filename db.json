@@ -4029,7 +4029,7 @@
   }
  ],
  "cash": {
-  "nakit": 1925,
+  "nakit": 1725,
   "acc-garanti-bbva": 5366.36,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 80.43,
@@ -4046,6 +4046,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "lowfj9camxuqp2z0",
+   "date": "2026-12-19",
+   "createdAt": "2026-12-19T18:17:32.748Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 200,
+   "title": "Çay"
+  },
   {
    "id": "9it66f85mxuqovk0",
    "date": "2026-12-19",
