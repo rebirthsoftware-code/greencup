@@ -4029,7 +4029,7 @@
   }
  ],
  "cash": {
-  "nakit": 1940,
+  "nakit": 1925,
   "acc-garanti-bbva": 5366.36,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 80.43,
@@ -4046,6 +4046,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "9it66f85mxuqovk0",
+   "date": "2026-12-19",
+   "createdAt": "2026-12-19T18:17:23.136Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 15,
+   "title": "Soda"
+  },
   {
    "id": "lt3atfvkmxuj4sna",
    "date": "2026-12-19",
