@@ -4029,7 +4029,7 @@
   }
  ],
  "cash": {
-  "nakit": 5340,
+  "nakit": 1940,
   "acc-garanti-bbva": 5366.36,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 80.43,
@@ -4046,6 +4046,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "lt3atfvkmxuj4sna",
+   "date": "2026-12-19",
+   "createdAt": "2026-12-19T14:45:48.934Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 3400,
+   "title": "Otobüs rize"
+  },
   {
    "id": "obz7kv4kmxuib4e5",
    "date": "2026-12-19",
