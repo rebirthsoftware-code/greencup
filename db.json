@@ -4029,7 +4029,7 @@
   }
  ],
  "cash": {
-  "nakit": 1485,
+  "nakit": 1360,
   "acc-garanti-bbva": 5366.36,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 80.43,
@@ -4046,6 +4046,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "04ukm5rymxuwuhx2",
+   "date": "2026-12-19",
+   "createdAt": "2026-12-19T21:09:43.094Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 125,
+   "title": "Sigara"
+  },
   {
    "id": "hexzbz4nmxurjv1c",
    "date": "2026-12-19",
