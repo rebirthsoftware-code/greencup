@@ -4030,7 +4030,7 @@
  ],
  "cash": {
   "nakit": 1360,
-  "acc-garanti-bbva": 5366.36,
+  "acc-garanti-bbva": 8366.36,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 80.43,
   "acc-kuveyt-turk-kk": 9.15,
@@ -4046,6 +4046,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "pwwj9k6qmxvxwptk",
+   "date": "2026-12-20",
+   "createdAt": "2026-12-20T14:27:12.440Z",
+   "type": "in",
+   "account": "acc-garanti-bbva",
+   "amount": 3000,
+   "title": "Hüseyin abi otobüs"
+  },
   {
    "id": "04ukm5rymxuwuhx2",
    "date": "2026-12-19",
