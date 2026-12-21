@@ -917,6 +917,38 @@
  ],
  "transactions": [
   {
+   "id": "wsvscstrmxwyiz7y",
+   "customerId": "aqa821ztmxwyfz18",
+   "type": "payment",
+   "date": "2026-12-21",
+   "amount": 7000,
+   "method": "acc-garanti-bbva",
+   "saleId": "z5xg2vo4mxwyiz7d",
+   "createdAt": "2026-12-21T07:32:17.230Z"
+  },
+  {
+   "id": "z5xg2vo4mxwyiz7d",
+   "date": "2026-12-21",
+   "createdAt": "2026-12-21T07:32:17.230Z",
+   "customerId": "aqa821ztmxwyfz18",
+   "type": "sale",
+   "items": [
+    {
+     "name": "7oz Baskılı",
+     "unit": "koli",
+     "qty": 2,
+     "unitPrice": 3500,
+     "amount": 7000,
+     "custom": true
+    }
+   ],
+   "amount": 7000,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2026-12-21",
+   "method": "acc-garanti-bbva"
+  },
+  {
    "id": "u2ay1ewhmxt0bduw",
    "customerId": "6ya2mvbxmx926zd6",
    "type": "payment",
@@ -4043,7 +4075,7 @@
  ],
  "cash": {
   "nakit": 1105,
-  "acc-garanti-bbva": 6026.36,
+  "acc-garanti-bbva": 13026.36,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 80.43,
   "acc-kuveyt-turk-kk": 9.15,
@@ -4059,6 +4091,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "z13tedpsmxwyiz7y",
+   "date": "2026-12-21",
+   "type": "in",
+   "amount": 7000,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "wsvscstrmxwyiz7y"
+  },
   {
    "id": "bt938dqkmxw6nw6k",
    "date": "2026-12-20",
