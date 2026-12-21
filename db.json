@@ -4085,12 +4085,22 @@
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
-  "acc-halkbank": 751400,
+  "acc-halkbank": 756400,
   "acc-halkbank-kk": 0,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "mhlrh04qmxxc8me5",
+   "date": "2026-12-21",
+   "createdAt": "2026-12-21T13:56:08.669Z",
+   "type": "in",
+   "amount": 5000,
+   "account": "acc-halkbank",
+   "title": "Bakiye düzeltme",
+   "adjust": true
+  },
   {
    "id": "qlz2oac6mxxc8583",
    "date": "2026-12-21",
