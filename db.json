@@ -4075,7 +4075,7 @@
  ],
  "cash": {
   "nakit": 0,
-  "acc-garanti-bbva": 13026.36,
+  "acc-garanti-bbva": 5026.36,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 80.43,
   "acc-kuveyt-turk-kk": 9.15,
@@ -4091,6 +4091,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "55p1107omxx3652a",
+   "date": "2026-12-21",
+   "createdAt": "2026-12-21T09:42:16.354Z",
+   "type": "out",
+   "account": "acc-garanti-bbva",
+   "amount": 8000,
+   "title": "Ziraat Kredi kartı ödemesi"
+  },
   {
    "id": "c83qzvt3mxx35ucl",
    "date": "2026-12-21",
