@@ -4086,11 +4086,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 756400,
-  "acc-halkbank-kk": 178981.33,
+  "acc-halkbank-kk": 178781.33,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "sq31hq5mmxxqb3u4",
+   "date": "2026-12-21",
+   "createdAt": "2026-12-21T20:29:59.212Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 200,
+   "title": "İlaç"
+  },
   {
    "id": "gjh7dzkimxxoiv4c",
    "date": "2026-12-21",
