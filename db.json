@@ -4074,7 +4074,7 @@
   }
  ],
  "cash": {
-  "nakit": 0,
+  "nakit": 1350,
   "acc-garanti-bbva": 33676.36,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 80.43,
@@ -4091,6 +4091,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "mbcq4ypjmxxannrc",
+   "date": "2026-12-21",
+   "createdAt": "2026-12-21T13:11:51.048Z",
+   "type": "in",
+   "account": "nakit",
+   "amount": 1350,
+   "title": "Veysel"
+  },
   {
    "id": "a5eocdjnmxxan50r",
    "date": "2026-12-21",
