@@ -4086,11 +4086,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 756400,
-  "acc-halkbank-kk": 185500,
+  "acc-halkbank-kk": 183835,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "59h1pc1qmxxcdk0m",
+   "date": "2026-12-21",
+   "createdAt": "2026-12-21T13:59:58.870Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 1665,
+   "title": "Yemek"
+  },
   {
    "id": "eqghj52dmxxc953o",
    "date": "2026-12-21",
