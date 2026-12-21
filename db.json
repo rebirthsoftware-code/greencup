@@ -194,6 +194,19 @@
  ],
  "customers": [
   {
+   "id": "aqa821ztmxwyfz18",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-21T07:29:57.035Z",
+   "name": "Mavi Studıo",
+   "type": "Diğer",
+   "phone": "+90 (505) 312 18 08",
+   "city": "Şanlıurfa",
+   "district": "Merkez",
+   "notes": "",
+   "address": "Spor salonu",
+   "updatedAt": "2026-12-21T07:29:57.035Z"
+  },
+  {
    "id": "hp414ty7mxn0ouc4",
    "color": "#0E6B3F",
    "createdAt": "2026-12-14T08:35:08.327Z",
