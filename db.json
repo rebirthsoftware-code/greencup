@@ -4085,12 +4085,21 @@
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
-  "acc-halkbank": 0,
+  "acc-halkbank": 751400,
   "acc-halkbank-kk": 0,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "um8fjh7nmxx6wl3g",
+   "date": "2026-12-21",
+   "createdAt": "2026-12-21T11:26:49.036Z",
+   "type": "in",
+   "account": "acc-halkbank",
+   "amount": 751400,
+   "title": "Esnaf Kefalet Kredi"
+  },
   {
    "id": "1pvdn448mxx6rrvx",
    "date": "2026-12-21",
