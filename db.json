@@ -929,6 +929,28 @@
  ],
  "transactions": [
   {
+   "id": "bo5ipgufmxys07u4",
+   "customerId": "0cy6o7y5mucnvmjg",
+   "type": "sale",
+   "date": "2026-12-22",
+   "createdAt": "2026-12-22T14:05:16.588Z",
+   "fromReserve": true,
+   "items": [
+    {
+     "name": "Craft çanta Cozy",
+     "unit": "koli",
+     "qty": 1,
+     "unitPrice": 0,
+     "amount": 0
+    }
+   ],
+   "amount": 0,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2026-12-22",
+   "note": "Depodan teslim"
+  },
+  {
    "id": "rkhjvcvfmxyrzxvv",
    "customerId": "0cy6o7y5mucnvmjg",
    "type": "sale",
@@ -3911,8 +3933,8 @@
    "customerId": "0cy6o7y5mucnvmjg",
    "name": "Craft çanta Cozy",
    "unit": "koli",
-   "qty": 2,
-   "updatedAt": "2026-09-22T12:39:58.727Z"
+   "qty": 1,
+   "updatedAt": "2026-12-22T14:05:16.588Z"
   },
   {
    "id": "4m7as0vymucnvxjz",
