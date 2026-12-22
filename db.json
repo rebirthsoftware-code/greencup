@@ -4211,11 +4211,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 754035,
-  "acc-halkbank-kk": 140446.83,
+  "acc-halkbank-kk": 138693.48,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "bq1tdgz8mxz7d1s7",
+   "date": "2026-12-22",
+   "createdAt": "2026-12-22T21:15:09.511Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 1753.35,
+   "title": "Barış"
+  },
   {
    "id": "efsg8bc0mxz6p7bz",
    "date": "2026-12-22",
