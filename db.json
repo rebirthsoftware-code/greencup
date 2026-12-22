@@ -4086,11 +4086,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 754035,
-  "acc-halkbank-kk": 180446.83,
+  "acc-halkbank-kk": 140446.83,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "3kmvy5pmmxyjdhz0",
+   "date": "2026-12-22",
+   "createdAt": "2026-12-22T10:03:39.708Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 40000,
+   "title": "Nihat abi"
+  },
   {
    "id": "g5k7sljymxyhwddd",
    "date": "2026-12-22",
