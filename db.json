@@ -194,6 +194,18 @@
  ],
  "customers": [
   {
+   "id": "4a7o8rw3mxypzw47",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-22T13:09:02.181Z",
+   "name": "Somaklı Coffee Bakery",
+   "type": "Cafe & Restaurant",
+   "phone": "0 (537) 575 98 21",
+   "city": "Bartın",
+   "district": "Merkez",
+   "notes": "",
+   "updatedAt": "2026-12-22T13:09:02.181Z"
+  },
+  {
    "id": "aqa821ztmxwyfz18",
    "color": "#0E6B3F",
    "createdAt": "2026-12-21T07:29:57.035Z",
