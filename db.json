@@ -929,6 +929,28 @@
  ],
  "transactions": [
   {
+   "id": "rkhjvcvfmxyrzxvv",
+   "customerId": "0cy6o7y5mucnvmjg",
+   "type": "sale",
+   "date": "2026-12-22",
+   "createdAt": "2026-12-22T14:05:03.691Z",
+   "fromReserve": true,
+   "items": [
+    {
+     "name": "Pipet",
+     "unit": "adet",
+     "qty": 5000,
+     "unitPrice": 0,
+     "amount": 0
+    }
+   ],
+   "amount": 0,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2026-12-22",
+   "note": "Depodan teslim"
+  },
+  {
    "id": "80lp7ckjmxyr412f",
    "date": "2026-12-22",
    "createdAt": "2026-12-22T13:40:14.823Z",
@@ -3682,8 +3704,8 @@
    "customerId": "0cy6o7y5mucnvmjg",
    "name": "Pipet",
    "unit": "adet",
-   "qty": 10000,
-   "updatedAt": "2026-10-24T09:14:48.203Z"
+   "qty": 5000,
+   "updatedAt": "2026-12-22T14:05:03.691Z"
   },
   {
    "id": "gw143py0mvm6mqa2",
