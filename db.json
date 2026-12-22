@@ -929,6 +929,44 @@
  ],
  "transactions": [
   {
+   "id": "w54pmullmxyr3s6r",
+   "date": "2026-12-22",
+   "createdAt": "2026-12-22T13:40:03.342Z",
+   "customerId": "4a7o8rw3mxypzw47",
+   "type": "sale",
+   "items": [
+    {
+     "name": "12oz Ağır gramaj kapak dahil soğuk pet bardak",
+     "unit": "adet",
+     "qty": 10000,
+     "unitPrice": 4.2,
+     "amount": 42000,
+     "custom": true
+    },
+    {
+     "name": "14oz Ağır gramaj kapak dahil soğuk pet bardak",
+     "unit": "adet",
+     "qty": 5000,
+     "unitPrice": 4.45,
+     "amount": 22250,
+     "custom": true
+    },
+    {
+     "name": "8oz Doublewall Karton bardak",
+     "unit": "adet",
+     "qty": 3000,
+     "unitPrice": 6,
+     "amount": 18000,
+     "custom": true
+    }
+   ],
+   "amount": 82250,
+   "invoiced": false,
+   "payment": "vadeli",
+   "dueDate": "2027-01-31",
+   "method": "nakit"
+  },
+  {
    "id": "wsvscstrmxwyiz7y",
    "customerId": "aqa821ztmxwyfz18",
    "type": "payment",
