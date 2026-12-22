@@ -929,6 +929,28 @@
  ],
  "transactions": [
   {
+   "id": "fmaa2yuwmxys0f5z",
+   "customerId": "0cy6o7y5mucnvmjg",
+   "type": "sale",
+   "date": "2026-12-22",
+   "createdAt": "2026-12-22T14:05:26.087Z",
+   "fromReserve": true,
+   "items": [
+    {
+     "name": "7/12 ıslak mendil Cozy",
+     "unit": "koli",
+     "qty": 1,
+     "unitPrice": 0,
+     "amount": 0
+    }
+   ],
+   "amount": 0,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2026-12-22",
+   "note": "Depodan teslim"
+  },
+  {
    "id": "bo5ipgufmxys07u4",
    "customerId": "0cy6o7y5mucnvmjg",
    "type": "sale",
@@ -3942,8 +3964,8 @@
    "customerId": "0cy6o7y5mucnvmjg",
    "name": "7/12 ıslak mendil Cozy",
    "unit": "koli",
-   "qty": 4,
-   "updatedAt": "2026-09-22T12:39:55.295Z"
+   "qty": 3,
+   "updatedAt": "2026-12-22T14:05:26.087Z"
   },
   {
    "id": "8qczqrismucnsfj1",
