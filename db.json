@@ -4211,11 +4211,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 183448.46,
-  "acc-halkbank-kk": 128037.48,
+  "acc-halkbank-kk": 125514.48,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "9nepkij7my03nkzj",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T12:19:08.671Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 2523,
+   "title": "Berfin"
+  },
   {
    "id": "cyebgwtnmy03ivmb",
    "date": "2026-12-23",
