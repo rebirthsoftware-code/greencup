@@ -4232,12 +4232,21 @@
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
-  "acc-halkbank": 116431.7,
+  "acc-halkbank": 116414.94,
   "acc-halkbank-kk": 125206.48,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "4mnqu8f1my0f3qv9",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T17:39:38.565Z",
+   "type": "out",
+   "account": "acc-halkbank",
+   "amount": 16.76,
+   "title": "Komisyon"
+  },
   {
    "id": "9o46exbrmy0f3fn6",
    "date": "2026-12-23",
