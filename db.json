@@ -4221,7 +4221,7 @@
   }
  ],
  "cash": {
-  "nakit": 7880,
+  "nakit": 7330,
   "acc-garanti-bbva": 4101.66,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 10.43,
@@ -4238,6 +4238,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "3iix97ffmy0cbk0w",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T16:21:44.096Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 550,
+   "title": "Berfin"
+  },
   {
    "id": "n5wahxhgmy093m4e",
    "date": "2026-12-23",
