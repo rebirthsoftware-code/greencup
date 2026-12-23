@@ -4221,7 +4221,7 @@
   }
  ],
  "cash": {
-  "nakit": 1170,
+  "nakit": 18170,
   "acc-garanti-bbva": 6170.86,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 10.43,
@@ -4232,12 +4232,32 @@
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
-  "acc-halkbank": 183431.7,
+  "acc-halkbank": 166431.7,
   "acc-halkbank-kk": 125514.48,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "ezok59uvmy04hbt6",
+   "date": "2026-12-23",
+   "type": "in",
+   "amount": 17000,
+   "title": "Transfer: Halkbank → Nakit",
+   "account": "nakit",
+   "transferId": "5rb02rcgmy04hbt6",
+   "createdAt": "2026-12-23T12:42:16.458Z"
+  },
+  {
+   "id": "zyqxixvmmy04hbt6",
+   "date": "2026-12-23",
+   "type": "out",
+   "amount": 17000,
+   "title": "Transfer: Halkbank → Nakit",
+   "account": "acc-halkbank",
+   "transferId": "5rb02rcgmy04hbt6",
+   "createdAt": "2026-12-23T12:42:16.458Z"
+  },
   {
    "id": "k54c0xxumy04h33d",
    "date": "2026-12-23",
