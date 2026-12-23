@@ -4200,7 +4200,7 @@
  ],
  "cash": {
   "nakit": 1170,
-  "acc-garanti-bbva": 155896.23,
+  "acc-garanti-bbva": 66229.43,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 72.06,
   "acc-kuveyt-turk-kk": 9.15,
@@ -4216,6 +4216,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "amnryzfzmy02e6l8",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T11:43:50.493Z",
+   "type": "out",
+   "account": "acc-garanti-bbva",
+   "amount": 89666.8,
+   "title": "Samet abi"
+  },
   {
    "id": "a4x8g2p5my02a5uv",
    "date": "2026-12-23",
