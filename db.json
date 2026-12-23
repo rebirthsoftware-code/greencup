@@ -4210,12 +4210,21 @@
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
-  "acc-halkbank": 340350.52,
+  "acc-halkbank": 324998.76,
   "acc-halkbank-kk": 128037.48,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "geevkjfumy02wdjb",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T11:57:59.303Z",
+   "type": "out",
+   "account": "acc-halkbank",
+   "amount": 15351.76,
+   "title": "Muhasebe"
+  },
   {
    "id": "mczezqbjmy02skc8",
    "date": "2026-12-23",
