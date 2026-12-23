@@ -4210,12 +4210,21 @@
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
-  "acc-halkbank": 227465.22,
+  "acc-halkbank": 183448.46,
   "acc-halkbank-kk": 128037.48,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "cyebgwtnmy03ivmb",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T12:15:29.171Z",
+   "type": "out",
+   "account": "acc-halkbank",
+   "amount": 44016.76,
+   "title": "Kredi ilk taksit"
+  },
   {
    "id": "gcbhqbhmmy03fnlm",
    "date": "2026-12-23",
