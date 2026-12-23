@@ -4227,7 +4227,7 @@
   "acc-kuveyt-turk": 10.43,
   "acc-kuveyt-turk-kk": 97500,
   "acc-ziraat-bankasi": 0,
-  "acc-ziraat-bankasi-kk": 8000,
+  "acc-ziraat-bankasi-kk": 0,
   "acc-sekerbank": 0,
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
@@ -4238,6 +4238,16 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "4i7yxq0smy0f8dtx",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T17:43:14.949Z",
+   "type": "out",
+   "amount": 8000,
+   "account": "acc-ziraat-bankasi-kk",
+   "title": "Bakiye düzeltme",
+   "adjust": true
+  },
   {
    "id": "818pq0zlmy0f57q4",
    "date": "2026-12-23",
