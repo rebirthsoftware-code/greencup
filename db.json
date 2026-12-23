@@ -4210,12 +4210,21 @@
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
-  "acc-halkbank": 615035,
+  "acc-halkbank": 515019.04,
   "acc-halkbank-kk": 128037.48,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "26xei49lmy025kxr",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T11:37:09.184Z",
+   "type": "out",
+   "account": "acc-halkbank",
+   "amount": 100015.96,
+   "title": "Murat abi pet"
+  },
   {
    "id": "hye6z814my01ysp2",
    "date": "2026-12-23",
