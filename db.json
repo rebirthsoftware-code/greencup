@@ -4210,12 +4210,21 @@
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
-  "acc-halkbank": 365367.28,
+  "acc-halkbank": 340350.52,
   "acc-halkbank-kk": 128037.48,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "mczezqbjmy02skc8",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T11:55:01.497Z",
+   "type": "out",
+   "account": "acc-halkbank",
+   "amount": 25016.76,
+   "title": "Reşat"
+  },
   {
    "id": "2hfq5hrvmy02j2py",
    "date": "2026-12-23",
