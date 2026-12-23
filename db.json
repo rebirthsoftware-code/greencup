@@ -4221,7 +4221,7 @@
   }
  ],
  "cash": {
-  "nakit": 18170,
+  "nakit": 8170,
   "acc-garanti-bbva": 4101.66,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 10.43,
@@ -4238,6 +4238,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "ty3bziihmy054lyb",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T13:00:22.691Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 10000,
+   "title": "Alper abi Arçelik"
+  },
   {
    "id": "p8catwffmy0541kq",
    "date": "2026-12-23",
