@@ -4233,11 +4233,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 116414.94,
-  "acc-halkbank-kk": 121270.56,
+  "acc-halkbank-kk": 120310.56,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "2aezddoxmy0j0qxb",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T19:29:17.135Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 960,
+   "title": "Brew"
+  },
   {
    "id": "cdg8rfyxmy0i92oc",
    "date": "2026-12-23",
