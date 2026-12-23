@@ -4200,7 +4200,7 @@
  ],
  "cash": {
   "nakit": 1170,
-  "acc-garanti-bbva": 66229.43,
+  "acc-garanti-bbva": 6221.06,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 72.06,
   "acc-kuveyt-turk-kk": 9.15,
@@ -4216,6 +4216,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "a6w3e42tmy02h58c",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T11:46:08.700Z",
+   "type": "out",
+   "account": "acc-garanti-bbva",
+   "amount": 60008.37,
+   "title": "Efe pack"
+  },
   {
    "id": "amnryzfzmy02e6l8",
    "date": "2026-12-23",
