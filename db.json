@@ -4211,11 +4211,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 754035,
-  "acc-halkbank-kk": 138693.48,
+  "acc-halkbank-kk": 128037.48,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "247xqiqcmxzvtme2",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T08:39:53.498Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 10656,
+   "title": "Ceza mahkeme"
+  },
   {
    "id": "83k4llqlmxzrpt6r",
    "date": "2026-12-23",
