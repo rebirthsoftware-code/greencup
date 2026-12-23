@@ -4210,12 +4210,21 @@
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
-  "acc-halkbank": 324998.76,
+  "acc-halkbank": 227491.15,
   "acc-halkbank-kk": 128037.48,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "g56ejfysmy03e933",
+   "date": "2026-12-23",
+   "createdAt": "2026-12-23T12:11:53.343Z",
+   "type": "out",
+   "account": "acc-halkbank",
+   "amount": 97507.61,
+   "title": "Kuveyt Kredi Kartı Ödemesi"
+  },
   {
    "id": "geevkjfumy02wdjb",
    "date": "2026-12-23",
