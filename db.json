@@ -4221,7 +4221,7 @@
   }
  ],
  "cash": {
-  "nakit": 4700,
+  "nakit": 4100,
   "acc-garanti-bbva": 32996.53,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 10.43,
@@ -4238,6 +4238,16 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "687fkdoimy1hsq9d",
+   "date": "2026-12-24",
+   "createdAt": "2026-12-24T11:42:49.585Z",
+   "type": "out",
+   "amount": 600,
+   "account": "nakit",
+   "title": "Bakiye düzeltme",
+   "adjust": true
+  },
   {
    "id": "gi44u9wnmy1hr681",
    "date": "2026-12-24",
