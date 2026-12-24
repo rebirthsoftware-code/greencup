@@ -4221,7 +4221,7 @@
   }
  ],
  "cash": {
-  "nakit": 3250,
+  "nakit": 3050,
   "acc-garanti-bbva": 25996.53,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 10.43,
@@ -4238,6 +4238,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "6o1ii4odmy1ot8jv",
+   "date": "2026-12-24",
+   "createdAt": "2026-12-24T14:59:10.603Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 200,
+   "title": "Ayakkabı tamir"
+  },
   {
    "id": "i4yb5gpfmy1iwir9",
    "date": "2026-12-24",
