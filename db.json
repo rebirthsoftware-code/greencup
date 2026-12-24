@@ -4221,8 +4221,8 @@
   }
  ],
  "cash": {
-  "nakit": 13000,
-  "acc-garanti-bbva": 32996.53,
+  "nakit": 20000,
+  "acc-garanti-bbva": 25996.53,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 10.43,
   "acc-kuveyt-turk-kk": 97500,
@@ -4238,6 +4238,26 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "bk7jbtz3my1iw935",
+   "date": "2026-12-24",
+   "type": "in",
+   "amount": 7000,
+   "title": "Transfer: Garanti BBVA → Nakit",
+   "account": "nakit",
+   "transferId": "goyqqyc9my1iw935",
+   "createdAt": "2026-12-24T12:13:33.569Z"
+  },
+  {
+   "id": "cw2uncyimy1iw935",
+   "date": "2026-12-24",
+   "type": "out",
+   "amount": 7000,
+   "title": "Transfer: Garanti BBVA → Nakit",
+   "account": "acc-garanti-bbva",
+   "transferId": "goyqqyc9my1iw935",
+   "createdAt": "2026-12-24T12:13:33.569Z"
+  },
   {
    "id": "i1q9cu7vmy1iv6l7",
    "date": "2026-12-24",
