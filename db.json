@@ -4221,7 +4221,7 @@
   }
  ],
  "cash": {
-  "nakit": 13900,
+  "nakit": 13000,
   "acc-garanti-bbva": 32996.53,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 10.43,
@@ -4238,6 +4238,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "i1q9cu7vmy1iv6l7",
+   "date": "2026-12-24",
+   "createdAt": "2026-12-24T12:12:43.675Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 900,
+   "title": "Parfüm"
+  },
   {
    "id": "ehw28iljmy1iipxb",
    "date": "2026-12-24",
