@@ -4221,7 +4221,7 @@
   }
  ],
  "cash": {
-  "nakit": 2650,
+  "nakit": 1150,
   "acc-garanti-bbva": 25996.53,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 10.43,
@@ -4238,6 +4238,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "d9h004qdmy2ut9cy",
+   "date": "2026-12-25",
+   "createdAt": "2026-12-25T10:34:55.522Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 1500,
+   "title": "Koltuk yıkama"
+  },
   {
    "id": "u9w2or84my2ut0c0",
    "date": "2026-12-25",
