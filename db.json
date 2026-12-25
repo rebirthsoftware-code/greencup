@@ -4233,11 +4233,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 106414.94,
-  "acc-halkbank-kk": 117659.56,
+  "acc-halkbank-kk": 115899.56,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "pmwgdhcsmy36lwsj",
+   "date": "2026-12-25",
+   "createdAt": "2026-12-25T16:05:08.035Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 1760,
+   "title": "Mont"
+  },
   {
    "id": "wnpgtdoemy341fla",
    "date": "2026-12-25",
