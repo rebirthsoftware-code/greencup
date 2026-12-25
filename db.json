@@ -4233,11 +4233,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 106414.94,
-  "acc-halkbank-kk": 120310.56,
+  "acc-halkbank-kk": 119159.56,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "g3kc25urmy2xn5nw",
+   "date": "2026-12-25",
+   "createdAt": "2026-12-25T11:54:09.645Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 1151,
+   "title": "Market"
+  },
   {
    "id": "l1qgoxmumy2utm7l",
    "date": "2026-12-25",
