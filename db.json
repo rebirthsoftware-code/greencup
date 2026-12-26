@@ -4222,7 +4222,7 @@
  ],
  "cash": {
   "nakit": 3525,
-  "acc-garanti-bbva": 19996.53,
+  "acc-garanti-bbva": 16772.53,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 10.43,
   "acc-kuveyt-turk-kk": 97500,
@@ -4238,6 +4238,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "dnedb3l9my4vnhw4",
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T20:33:58.612Z",
+   "type": "out",
+   "account": "acc-garanti-bbva",
+   "amount": 3224,
+   "title": "Fatura"
+  },
   {
    "id": "kuv86q2emy4t1mwa",
    "date": "2026-12-26",
