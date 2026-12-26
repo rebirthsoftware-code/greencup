@@ -4233,11 +4233,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 106414.94,
-  "acc-halkbank-kk": 111334.56,
+  "acc-halkbank-kk": 93982.56,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "ovbz8bq7my434gps",
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T07:15:21.376Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 17352,
+   "title": "Televizyon"
+  },
   {
    "id": "mkdjlg1pmy3wz7vj",
    "date": "2026-12-26",
