@@ -4324,11 +4324,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 106414.94,
-  "acc-halkbank-kk": 93982.56,
+  "acc-halkbank-kk": 93452.56,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "hsgc1afjmy5xbsmi",
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T14:08:38.058Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 530,
+   "title": "Sueda"
+  },
   {
    "id": "j1pstwnbmy5xadqr",
    "date": "2026-12-27",
