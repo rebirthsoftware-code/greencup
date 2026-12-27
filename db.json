@@ -52,16 +52,6 @@
    "updatedAt": "2026-11-01T15:08:41.682Z"
   },
   {
-   "id": "lznuj2pbmvm7kngm",
-   "unit": "paket",
-   "stock": 0,
-   "price": 0,
-   "createdAt": "2026-10-24T09:40:39.238Z",
-   "name": "7OZ Karton Bardak (baskısız)",
-   "minStock": 0,
-   "updatedAt": "2026-10-24T09:40:56.285Z"
-  },
-  {
    "id": "jmoy8pnzmvm7msqa",
    "unit": "paket",
    "stock": 56,
@@ -12699,6 +12689,10 @@
   {
    "id": "ktmi7s14mvqi1ioe",
    "at": "2026-12-27T10:53:12.214Z"
+  },
+  {
+   "id": "lznuj2pbmvm7kngm",
+   "at": "2026-12-27T11:50:37.292Z"
   }
  ],
  "settings": {
