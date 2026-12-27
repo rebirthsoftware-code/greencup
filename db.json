@@ -956,6 +956,32 @@
  ],
  "transactions": [
   {
+   "id": "zbzu4muimy5tvd2v",
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T12:31:52.572Z",
+   "customerId": "gtm54hgbmy5tlas0",
+   "type": "sale",
+   "items": [
+    {
+     "name": "7/14 ıslak mendil",
+     "unit": "adet",
+     "qty": 10000,
+     "unitPrice": 1,
+     "amount": 10000,
+     "custom": true
+    }
+   ],
+   "amount": 12000,
+   "kdvRate": 20,
+   "subtotal": 10000,
+   "kdv": 2000,
+   "invoiced": true,
+   "payment": "vadeli",
+   "dueDate": "2027-01-10",
+   "method": "nakit",
+   "invoiceNo": "2026/0013"
+  },
+  {
    "id": "1p8ryaf5my5tk9cf",
    "date": "2026-12-27",
    "createdAt": "2026-12-27T12:23:14.515Z",
@@ -12710,7 +12736,7 @@
   "kdv": 20,
   "overdueDays": 5,
   "defaultDueDays": 15,
-  "invoiceSeq": 13,
+  "invoiceSeq": 14,
   "updatedAt": "2026-09-17T17:32:38.110Z"
  }
 }
