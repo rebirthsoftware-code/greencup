@@ -971,12 +971,16 @@
      "custom": true
     }
    ],
-   "amount": 6500,
+   "amount": 7800,
    "invoiced": true,
    "payment": "vadeli",
    "dueDate": "2027-01-10",
    "method": "nakit",
-   "invoiceNo": "2026/0012"
+   "invoiceNo": "2026/0012",
+   "kdvRate": 20,
+   "subtotal": 6500,
+   "kdv": 1300,
+   "updatedAt": "2026-12-27T12:26:11.979Z"
   },
   {
    "id": "s3zovee7my5qcgwm",
