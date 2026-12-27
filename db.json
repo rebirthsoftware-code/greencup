@@ -929,6 +929,28 @@
  ],
  "transactions": [
   {
+   "id": "s3zovee7my5qcgwm",
+   "customerId": "ctf5htz2mucodty7",
+   "type": "sale",
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T10:53:12.214Z",
+   "fromReserve": true,
+   "items": [
+    {
+     "name": "Tek Kat Peçete (koli içi 4800 adet)",
+     "unit": "koli",
+     "qty": 3,
+     "unitPrice": 0,
+     "amount": 0
+    }
+   ],
+   "amount": 0,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2026-12-27",
+   "note": "Depodan teslim"
+  },
+  {
    "id": "fsp64v23my03rs8n",
    "date": "2026-12-23",
    "createdAt": "2026-12-23T12:22:24.703Z",
@@ -3684,6 +3706,33 @@
  ],
  "reserved": [
   {
+   "id": "5kalyqz5my5q4bn1",
+   "createdAt": "2026-12-27T10:46:52.141Z",
+   "customerId": "8bfqvphsmub2ok0d",
+   "name": "16oz Doublewall Yılbaşı",
+   "unit": "adet",
+   "qty": 1000,
+   "updatedAt": "2026-12-27T10:46:52.141Z"
+  },
+  {
+   "id": "s3syw77xmy5pzhcw",
+   "createdAt": "2026-12-27T10:43:06.272Z",
+   "customerId": "8bfqvphsmub2ok0d",
+   "name": "90mm sıcak kapak",
+   "unit": "koli",
+   "qty": 5,
+   "updatedAt": "2026-12-27T10:47:32.470Z"
+  },
+  {
+   "id": "9a4ykyp1my5pxox6",
+   "createdAt": "2026-12-27T10:41:42.762Z",
+   "customerId": "8bfqvphsmub2ok0d",
+   "name": "14oz Doublewall Yılbaşı",
+   "unit": "adet",
+   "qty": 3000,
+   "updatedAt": "2026-12-27T10:47:18.989Z"
+  },
+  {
    "id": "cvm4undhmxq4ol48",
    "createdAt": "2026-12-16T12:50:13.352Z",
    "customerId": "8bfqvphsmub2ok0d",
@@ -3697,9 +3746,9 @@
    "createdAt": "2026-11-11T10:48:38.674Z",
    "customerId": "8bfqvphsmub2ok0d",
    "name": "11/6,5 Peçete Baskılı",
-   "unit": "adet",
-   "qty": 43200,
-   "updatedAt": "2026-11-11T12:24:45.102Z"
+   "unit": "koli",
+   "qty": 6,
+   "updatedAt": "2026-12-27T10:42:08.938Z"
   },
   {
    "id": "vqah7p3amwbzp0z9",
@@ -3736,15 +3785,6 @@
    "unit": "koli",
    "qty": 2,
    "updatedAt": "2026-10-27T10:22:25.396Z"
-  },
-  {
-   "id": "ktmi7s14mvqi1ioe",
-   "createdAt": "2026-10-27T09:44:47.054Z",
-   "customerId": "ctf5htz2mucodty7",
-   "name": "Tek Kat Peçete (koli içi 4800 adet)",
-   "unit": "koli",
-   "qty": 3,
-   "updatedAt": "2026-11-20T13:23:46.797Z"
   },
   {
    "id": "97mk1z1jmvm7zu30",
@@ -3787,9 +3827,9 @@
    "createdAt": "2026-10-24T09:14:11.520Z",
    "customerId": "8bfqvphsmub2ok0d",
    "name": "6/12 Islak mendil",
-   "unit": "adet",
-   "qty": 6667,
-   "updatedAt": "2026-11-11T12:25:27.615Z"
+   "unit": "koli",
+   "qty": 2,
+   "updatedAt": "2026-12-27T10:42:35.889Z"
   },
   {
    "id": "3voy7sijmvm6mjft",
@@ -3797,8 +3837,8 @@
    "customerId": "8bfqvphsmub2ok0d",
    "name": "Stick Şeker",
    "unit": "koli",
-   "qty": 4,
-   "updatedAt": "2026-12-16T12:50:21.215Z"
+   "qty": 14,
+   "updatedAt": "2026-12-27T10:44:41.635Z"
   },
   {
    "id": "19kko08umv7uecqj",
@@ -12644,6 +12684,10 @@
   {
    "id": "4tc92566mucor3a1",
    "at": "2026-12-16T12:50:13.352Z"
+  },
+  {
+   "id": "ktmi7s14mvqi1ioe",
+   "at": "2026-12-27T10:53:12.214Z"
   }
  ],
  "settings": {
