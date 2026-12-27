@@ -956,6 +956,28 @@
  ],
  "transactions": [
   {
+   "id": "yrihxb7umy5twp14",
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T12:32:54.715Z",
+   "customerId": "s71b9mx2mx8r2lfm",
+   "type": "sale",
+   "items": [
+    {
+     "name": "8oz Doublewall Yılbaşı",
+     "unit": "adet",
+     "qty": 5000,
+     "unitPrice": 3.2,
+     "amount": 16000,
+     "custom": true
+    }
+   ],
+   "amount": 16000,
+   "invoiced": false,
+   "payment": "vadeli",
+   "dueDate": "2027-01-10",
+   "method": "nakit"
+  },
+  {
    "id": "zbzu4muimy5tvd2v",
    "date": "2026-12-27",
    "createdAt": "2026-12-27T12:31:52.572Z",
