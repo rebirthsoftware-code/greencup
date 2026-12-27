@@ -4109,15 +4109,6 @@
    "updatedAt": "2026-10-14T16:10:08.928Z"
   },
   {
-   "id": "4el2qlgumul5zzpd",
-   "createdAt": "2026-09-28T11:29:07.201Z",
-   "unit": "adet",
-   "customerId": "nb35yakrmu5t27t0",
-   "name": "Pipet",
-   "qty": 5000,
-   "updatedAt": "2026-09-28T11:29:07.201Z"
-  },
-  {
    "id": "ddfy79obmucown62",
    "createdAt": "2026-09-22T13:08:28.106Z",
    "unit": "kg",
@@ -12679,6 +12670,10 @@
   {
    "id": "n56vc6c6mw1zlw1f",
    "at": "2026-12-27T12:18:08.820Z"
+  },
+  {
+   "id": "4el2qlgumul5zzpd",
+   "at": "2026-12-27T12:18:12.886Z"
   }
  ],
  "settings": {
