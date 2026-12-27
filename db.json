@@ -4082,15 +4082,6 @@
    "updatedAt": "2026-11-04T10:41:58.899Z"
   },
   {
-   "id": "pwwv4t9wmw1zle1b",
-   "createdAt": "2026-11-04T10:41:35.567Z",
-   "unit": "adet",
-   "customerId": "uswxua2cmw1yim9o",
-   "name": "14oz dw",
-   "qty": 1000,
-   "updatedAt": "2026-11-04T10:41:35.567Z"
-  },
-  {
    "id": "py6bmhg6mw0cgjf0",
    "createdAt": "2026-11-03T07:06:11.916Z",
    "unit": "adet",
@@ -12689,6 +12680,10 @@
   {
    "id": "vx465epzmvow2a4b",
    "at": "2026-12-27T12:18:00.154Z"
+  },
+  {
+   "id": "pwwv4t9wmw1zle1b",
+   "at": "2026-12-27T12:18:05.121Z"
   }
  ],
  "settings": {
