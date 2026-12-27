@@ -4073,15 +4073,6 @@
  ],
  "production": [
   {
-   "id": "n56vc6c6mw1zlw1f",
-   "createdAt": "2026-11-04T10:41:58.899Z",
-   "unit": "adet",
-   "customerId": "uswxua2cmw1yim9o",
-   "name": "14oz Hafif gramaj pet",
-   "qty": 1000,
-   "updatedAt": "2026-11-04T10:41:58.899Z"
-  },
-  {
    "id": "py6bmhg6mw0cgjf0",
    "createdAt": "2026-11-03T07:06:11.916Z",
    "unit": "adet",
@@ -12684,6 +12675,10 @@
   {
    "id": "pwwv4t9wmw1zle1b",
    "at": "2026-12-27T12:18:05.121Z"
+  },
+  {
+   "id": "n56vc6c6mw1zlw1f",
+   "at": "2026-12-27T12:18:08.820Z"
   }
  ],
  "settings": {
