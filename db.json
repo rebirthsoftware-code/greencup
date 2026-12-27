@@ -4324,11 +4324,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 106414.94,
-  "acc-halkbank-kk": 93452.56,
+  "acc-halkbank-kk": 88162.56,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "2pzk67xmmy6787eo",
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T18:45:46.752Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 5290,
+   "title": "Dükkan vana"
+  },
   {
    "id": "bj4pgu5vmy65uztl",
    "date": "2026-12-27",
