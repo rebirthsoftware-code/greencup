@@ -3856,9 +3856,9 @@
    "createdAt": "2026-10-05T07:49:58.597Z",
    "customerId": "0cy6o7y5mucnvmjg",
    "name": "Yağlı kâğıt",
-   "unit": "kg",
-   "qty": 100,
-   "updatedAt": "2026-10-05T07:49:58.597Z"
+   "unit": "paket",
+   "qty": 7,
+   "updatedAt": "2026-12-27T12:14:12.349Z"
   },
   {
    "id": "5qiwueonmufaf4is",
