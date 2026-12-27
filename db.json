@@ -190,6 +190,17 @@
    "name": "95 çap düz delikli kapak (koli içi 1.000 adet)",
    "minStock": 0,
    "updatedAt": "2026-11-01T15:10:44.019Z"
+  },
+  {
+   "id": "8pdxgw0rmy5sdwch",
+   "unit": "koli",
+   "stock": 5,
+   "price": 0,
+   "createdAt": "2026-12-27T11:50:18.113Z",
+   "name": "Pipet",
+   "minStock": 0,
+   "category": "yan",
+   "updatedAt": "2026-12-27T11:50:18.113Z"
   }
  ],
  "customers": [
