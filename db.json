@@ -4073,15 +4073,6 @@
  ],
  "production": [
   {
-   "id": "py6bmhg6mw0cgjf0",
-   "createdAt": "2026-11-03T07:06:11.916Z",
-   "unit": "adet",
-   "customerId": "k0g0wjfsmub2ppuo",
-   "name": "İnce Gramaj sleev",
-   "qty": 20000,
-   "updatedAt": "2026-11-03T07:06:11.916Z"
-  },
-  {
    "id": "vk5u4ekqmvzjnyux",
    "createdAt": "2026-11-02T17:40:09.657Z",
    "unit": "adet",
@@ -4098,15 +4089,6 @@
    "name": "7/12 Islak Mendil",
    "qty": 10000,
    "updatedAt": "2026-10-26T06:51:24.025Z"
-  },
-  {
-   "id": "dumedppcmv8b30yo",
-   "createdAt": "2026-10-14T16:10:08.928Z",
-   "unit": "adet",
-   "customerId": "k0g0wjfsmub2ppuo",
-   "name": "Pipet",
-   "qty": 20000,
-   "updatedAt": "2026-10-14T16:10:08.928Z"
   }
  ],
  "accounts": [
@@ -12668,6 +12650,14 @@
   {
    "id": "ddfy79obmucown62",
    "at": "2026-12-27T12:18:17.454Z"
+  },
+  {
+   "id": "dumedppcmv8b30yo",
+   "at": "2026-12-27T12:18:21.203Z"
+  },
+  {
+   "id": "py6bmhg6mw0cgjf0",
+   "at": "2026-12-27T12:18:27.501Z"
   }
  ],
  "settings": {
