@@ -4071,17 +4071,7 @@
    "unit": "koli"
   }
  ],
- "production": [
-  {
-   "id": "vk5u4ekqmvzjnyux",
-   "createdAt": "2026-11-02T17:40:09.657Z",
-   "unit": "adet",
-   "customerId": "n0li5b5vmucp3ngk",
-   "name": "Pipet",
-   "qty": 5000,
-   "updatedAt": "2026-11-02T17:40:09.657Z"
-  }
- ],
+ "production": [],
  "accounts": [
   {
    "id": "nakit",
@@ -12653,6 +12643,10 @@
   {
    "id": "h1q5d67lmvoweozd",
    "at": "2026-12-27T12:18:30.803Z"
+  },
+  {
+   "id": "vk5u4ekqmvzjnyux",
+   "at": "2026-12-27T12:18:34.236Z"
   }
  ],
  "settings": {
