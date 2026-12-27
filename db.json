@@ -4080,15 +4080,6 @@
    "name": "Pipet",
    "qty": 5000,
    "updatedAt": "2026-11-02T17:40:09.657Z"
-  },
-  {
-   "id": "h1q5d67lmvoweozd",
-   "createdAt": "2026-10-26T06:51:24.025Z",
-   "unit": "adet",
-   "customerId": "gt35fmbpmunoiww9",
-   "name": "7/12 Islak Mendil",
-   "qty": 10000,
-   "updatedAt": "2026-10-26T06:51:24.025Z"
   }
  ],
  "accounts": [
@@ -12658,6 +12649,10 @@
   {
    "id": "py6bmhg6mw0cgjf0",
    "at": "2026-12-27T12:18:27.501Z"
+  },
+  {
+   "id": "h1q5d67lmvoweozd",
+   "at": "2026-12-27T12:18:30.803Z"
   }
  ],
  "settings": {
