@@ -956,6 +956,28 @@
  ],
  "transactions": [
   {
+   "id": "ip4oe0gxmy5u3n29",
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T12:38:18.759Z",
+   "customerId": "hp414ty7mxn0ouc4",
+   "type": "sale",
+   "items": [
+    {
+     "name": "14oz Doublewall",
+     "unit": "adet",
+     "qty": 1000,
+     "unitPrice": 6.5,
+     "amount": 6500,
+     "custom": true
+    }
+   ],
+   "amount": 6500,
+   "invoiced": false,
+   "payment": "vadeli",
+   "dueDate": "2027-01-10",
+   "method": "nakit"
+  },
+  {
    "id": "yrihxb7umy5twp14",
    "date": "2026-12-27",
    "createdAt": "2026-12-27T12:32:54.715Z",
