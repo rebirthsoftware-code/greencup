@@ -956,6 +956,16 @@
  ],
  "transactions": [
   {
+   "id": "22bfj66cmy5x2fi0",
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T14:01:21.144Z",
+   "customerId": "s71b9mx2mx8r2lfm",
+   "note": "Nakliye",
+   "type": "debt",
+   "amount": 2000,
+   "dueDate": "2027-01-10"
+  },
+  {
    "id": "ip4oe0gxmy5u3n29",
    "date": "2026-12-27",
    "createdAt": "2026-12-27T12:38:18.759Z",
