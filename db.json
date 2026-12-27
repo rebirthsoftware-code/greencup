@@ -943,6 +943,29 @@
  ],
  "transactions": [
   {
+   "id": "1p8ryaf5my5tk9cf",
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T12:23:14.515Z",
+   "customerId": "iqczo7semy5tj9tu",
+   "type": "sale",
+   "items": [
+    {
+     "name": "14oz Doublewall",
+     "unit": "adet",
+     "qty": 1000,
+     "unitPrice": 6.5,
+     "amount": 6500,
+     "custom": true
+    }
+   ],
+   "amount": 6500,
+   "invoiced": true,
+   "payment": "vadeli",
+   "dueDate": "2027-01-10",
+   "method": "nakit",
+   "invoiceNo": "2026/0012"
+  },
+  {
    "id": "s3zovee7my5qcgwm",
    "customerId": "ctf5htz2mucodty7",
    "type": "sale",
@@ -12670,7 +12693,7 @@
   "kdv": 20,
   "overdueDays": 5,
   "defaultDueDays": 15,
-  "invoiceSeq": 12,
+  "invoiceSeq": 13,
   "updatedAt": "2026-09-17T17:32:38.110Z"
  }
 }
