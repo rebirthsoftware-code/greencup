@@ -4118,15 +4118,6 @@
    "updatedAt": "2026-10-26T06:51:24.025Z"
   },
   {
-   "id": "vx465epzmvow2a4b",
-   "createdAt": "2026-10-26T06:41:44.891Z",
-   "unit": "adet",
-   "customerId": "7gfwsnosmvovtn4w",
-   "name": "Pet Ağır Gramaj 16oz Revue",
-   "qty": 3000,
-   "updatedAt": "2026-10-26T06:41:44.891Z"
-  },
-  {
    "id": "dumedppcmv8b30yo",
    "createdAt": "2026-10-14T16:10:08.928Z",
    "unit": "adet",
@@ -12694,6 +12685,10 @@
   {
    "id": "lznuj2pbmvm7kngm",
    "at": "2026-12-27T11:50:37.292Z"
+  },
+  {
+   "id": "vx465epzmvow2a4b",
+   "at": "2026-12-27T12:18:00.154Z"
   }
  ],
  "settings": {
