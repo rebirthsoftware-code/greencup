@@ -196,6 +196,19 @@
  ],
  "customers": [
   {
+   "id": "gtm54hgbmy5tlas0",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-27T12:24:03.027Z",
+   "name": "Rota Balık",
+   "type": "Restaurant",
+   "phone": "+90 538 047 67 77",
+   "city": "Zonguldak ",
+   "district": "Merkez",
+   "notes": "",
+   "address": "Uzunkum",
+   "updatedAt": "2026-12-27T12:24:03.027Z"
+  },
+  {
    "id": "iqczo7semy5tj9tu",
    "color": "#0E6B3F",
    "createdAt": "2026-12-27T12:22:28.492Z",
