@@ -3873,10 +3873,10 @@
    "id": "tujk3jm6mufa4x5w",
    "createdAt": "2026-09-24T08:38:18.596Z",
    "customerId": "0cy6o7y5mucnvmjg",
-   "name": "Tatlı Kutusu",
-   "unit": "adet",
-   "qty": 5000,
-   "updatedAt": "2026-09-24T08:38:18.596Z"
+   "name": "Tatlı Kutusu (paket içi 200 adet)",
+   "unit": "paket",
+   "qty": 23,
+   "updatedAt": "2026-12-27T12:13:08.378Z"
   },
   {
    "id": "h4pgxp8dmudvl6wv",
@@ -4028,8 +4028,8 @@
    "customerId": "0cy6o7y5mucnvmjg",
    "name": "7/12 ıslak mendil Cozy",
    "unit": "koli",
-   "qty": 3,
-   "updatedAt": "2026-12-22T14:05:26.087Z"
+   "qty": 2,
+   "updatedAt": "2026-12-27T12:13:35.412Z"
   },
   {
    "id": "8qczqrismucnsfj1",
