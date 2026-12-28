@@ -196,6 +196,19 @@
  ],
  "customers": [
   {
+   "id": "8hl0tq2smy7j5tvg",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-28T17:07:37.477Z",
+   "name": "Alura Coffee",
+   "type": "Cafe & Restaurant",
+   "phone": "",
+   "city": "Zonguldak ",
+   "district": "Çaycuma",
+   "notes": "",
+   "address": "Kayıkçılar",
+   "updatedAt": "2026-12-28T17:07:37.477Z"
+  },
+  {
    "id": "gtm54hgbmy5tlas0",
    "color": "#0E6B3F",
    "createdAt": "2026-12-27T12:24:03.027Z",
@@ -4362,7 +4375,7 @@
   }
  ],
  "cash": {
-  "nakit": 1140,
+  "nakit": 960,
   "acc-garanti-bbva": 14772.53,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 18580.43,
@@ -4379,6 +4392,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "366zbb44my7jakql",
+   "date": "2026-12-28",
+   "createdAt": "2026-12-28T17:11:18.909Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 180,
+   "title": "Yemek"
+  },
   {
    "id": "gzl17xxamy7b1bse",
    "date": "2026-12-28",
