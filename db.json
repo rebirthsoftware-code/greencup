@@ -115,7 +115,7 @@
   {
    "id": "nigrxzehmvm82pof",
    "unit": "adet",
-   "stock": 2800,
+   "stock": 0,
    "price": 0.85,
    "createdAt": "2026-10-24T09:54:41.919Z",
    "name": "4OZ Sıcak Kapak (siyah) (koli içi 3.000 adet)",
@@ -969,6 +969,28 @@
   }
  ],
  "transactions": [
+  {
+   "id": "u3rzj8vjmy7rmxrp",
+   "date": "2026-12-28",
+   "createdAt": "2026-12-28T21:04:52.600Z",
+   "customerId": "6ya2mvbxmx926zd6",
+   "type": "sale",
+   "items": [
+    {
+     "productId": "nigrxzehmvm82pof",
+     "name": "4OZ Sıcak Kapak (siyah) (koli içi 3.000 adet)",
+     "unit": "adet",
+     "qty": 2800,
+     "unitPrice": 0.85,
+     "amount": 2380
+    }
+   ],
+   "amount": 2380,
+   "invoiced": false,
+   "payment": "vadeli",
+   "dueDate": "2027-01-20",
+   "method": "nakit"
+  },
   {
    "id": "vjn7pmi6my7b1bse",
    "customerId": "lxx2ph97muflj0q5",
