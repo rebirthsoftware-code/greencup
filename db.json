@@ -1110,16 +1110,17 @@
      "name": "14oz Doublewall",
      "unit": "adet",
      "qty": 1000,
-     "unitPrice": 6.5,
-     "amount": 6500,
+     "unitPrice": 5.35,
+     "amount": 5350,
      "custom": true
     }
    ],
-   "amount": 6500,
+   "amount": 5350,
    "invoiced": false,
    "payment": "vadeli",
    "dueDate": "2027-01-10",
-   "method": "nakit"
+   "method": "nakit",
+   "updatedAt": "2026-12-28T21:07:10.066Z"
   },
   {
    "id": "yrihxb7umy5twp14",
