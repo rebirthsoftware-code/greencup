@@ -4342,11 +4342,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 106414.94,
-  "acc-halkbank-kk": 88162.56,
+  "acc-halkbank-kk": 83711.89,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "1nd4lgalmy7azcp9",
+   "date": "2026-12-28",
+   "createdAt": "2026-12-28T13:18:38.349Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 4450.67,
+   "title": "Yakıt"
+  },
   {
    "id": "wmyvvv34my79ga96",
    "date": "2026-12-28",
