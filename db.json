@@ -956,6 +956,38 @@
  ],
  "transactions": [
   {
+   "id": "vjn7pmi6my7b1bse",
+   "customerId": "lxx2ph97muflj0q5",
+   "type": "payment",
+   "date": "2026-12-28",
+   "amount": 7000,
+   "method": "acc-halkbank",
+   "saleId": "d16cel98my7b1bry",
+   "createdAt": "2026-12-28T13:20:10.478Z"
+  },
+  {
+   "id": "d16cel98my7b1bry",
+   "date": "2026-12-28",
+   "createdAt": "2026-12-28T13:20:10.478Z",
+   "customerId": "lxx2ph97muflj0q5",
+   "type": "sale",
+   "items": [
+    {
+     "name": "Stick Şeker",
+     "unit": "adet",
+     "qty": 20000,
+     "unitPrice": 0.35,
+     "amount": 7000,
+     "custom": true
+    }
+   ],
+   "amount": 7000,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2026-12-28",
+   "method": "acc-halkbank"
+  },
+  {
    "id": "6t67uxexmy79ga95",
    "date": "2026-12-28",
    "createdAt": "2026-12-28T12:35:49.098Z",
@@ -4341,12 +4373,21 @@
   "acc-sekerbank-kk": 0,
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
-  "acc-halkbank": 106414.94,
+  "acc-halkbank": 113414.94,
   "acc-halkbank-kk": 83711.89,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "gzl17xxamy7b1bse",
+   "date": "2026-12-28",
+   "type": "in",
+   "amount": 7000,
+   "title": "Tahsilat",
+   "account": "acc-halkbank",
+   "txId": "vjn7pmi6my7b1bse"
+  },
   {
    "id": "1nd4lgalmy7azcp9",
    "date": "2026-12-28",
