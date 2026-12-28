@@ -970,6 +970,28 @@
  ],
  "transactions": [
   {
+   "id": "6wnzehxlmy7rpa9k",
+   "date": "2026-12-28",
+   "createdAt": "2026-12-28T21:06:42.107Z",
+   "customerId": "n0li5b5vmucp3ngk",
+   "type": "sale",
+   "items": [
+    {
+     "name": "Stick Şeker",
+     "unit": "adet",
+     "qty": 20000,
+     "unitPrice": 0.4,
+     "amount": 8000,
+     "custom": true
+    }
+   ],
+   "amount": 8000,
+   "invoiced": false,
+   "payment": "vadeli",
+   "dueDate": "2027-01-11",
+   "method": "nakit"
+  },
+  {
    "id": "tlmag7vfmy7roj67",
    "date": "2026-12-28",
    "createdAt": "2026-12-28T21:06:06.995Z",
