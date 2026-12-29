@@ -970,6 +970,15 @@
  ],
  "transactions": [
   {
+   "id": "0qi7r7ykmy8s193k",
+   "date": "2026-12-29",
+   "createdAt": "2026-12-29T14:03:46.640Z",
+   "customerId": "979rurzlmxg8s854",
+   "type": "payment",
+   "amount": 12600,
+   "method": "acc-kuveyt-turk"
+  },
+  {
    "id": "idj3v9ehmy8ou8qn",
    "customerId": "8k6q25l9mucntoaa",
    "type": "sale",
@@ -4472,7 +4481,7 @@
   "nakit": 4410,
   "acc-garanti-bbva": 7764.16,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 580.43,
+  "acc-kuveyt-turk": 13180.43,
   "acc-kuveyt-turk-kk": 97500,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 0,
@@ -4486,6 +4495,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "rxmvtlcimy8s193k",
+   "date": "2026-12-29",
+   "type": "in",
+   "amount": 12600,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "0qi7r7ykmy8s193k"
+  },
   {
    "id": "2wfdkapvmy8qhp58",
    "date": "2026-12-29",
