@@ -4448,9 +4448,9 @@
  ],
  "cash": {
   "nakit": 210,
-  "acc-garanti-bbva": 14772.53,
+  "acc-garanti-bbva": 7772.53,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 18580.43,
+  "acc-kuveyt-turk": 25580.43,
   "acc-kuveyt-turk-kk": 97500,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 0,
@@ -4464,6 +4464,26 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "i3k4eznlmy8lcd5o",
+   "date": "2026-12-29",
+   "type": "in",
+   "amount": 7000,
+   "title": "Transfer: Garanti BBVA → Kuveyt Türk",
+   "account": "acc-kuveyt-turk",
+   "transferId": "fdyhwwuvmy8lcd5o",
+   "createdAt": "2026-12-29T10:56:27.804Z"
+  },
+  {
+   "id": "ap031cscmy8lcd5o",
+   "date": "2026-12-29",
+   "type": "out",
+   "amount": 7000,
+   "title": "Transfer: Garanti BBVA → Kuveyt Türk",
+   "account": "acc-garanti-bbva",
+   "transferId": "fdyhwwuvmy8lcd5o",
+   "createdAt": "2026-12-29T10:56:27.804Z"
+  },
   {
    "id": "3d8pmaqymy8lb1i2",
    "date": "2026-12-29",
