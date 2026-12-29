@@ -4498,7 +4498,7 @@
  ],
  "cash": {
   "nakit": 4410,
-  "acc-garanti-bbva": 7764.16,
+  "acc-garanti-bbva": 8564.16,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 31465.43,
   "acc-kuveyt-turk-kk": 97500,
@@ -4514,6 +4514,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "5i53f6f8my8th82d",
+   "date": "2026-12-29",
+   "createdAt": "2026-12-29T14:44:11.413Z",
+   "type": "in",
+   "account": "acc-garanti-bbva",
+   "amount": 800,
+   "title": "Sevil abla"
+  },
   {
    "id": "ax1668n3my8s7izu",
    "date": "2026-12-29",
