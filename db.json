@@ -197,6 +197,19 @@
  ],
  "customers": [
   {
+   "id": "kp200wtlmy8timlh",
+   "color": "#0E6B3F",
+   "createdAt": "2026-12-29T14:45:16.911Z",
+   "name": "Say Marina",
+   "type": "Cafe & Restaurant",
+   "phone": "0 (536) 503 12 10",
+   "city": "Zonguldak ",
+   "district": "Kozlu ",
+   "notes": "",
+   "address": "Sahil",
+   "updatedAt": "2026-12-29T14:45:16.911Z"
+  },
+  {
    "id": "8hl0tq2smy7j5tvg",
    "color": "#0E6B3F",
    "createdAt": "2026-12-28T17:07:37.477Z",
