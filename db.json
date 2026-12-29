@@ -4500,7 +4500,7 @@
   "nakit": 4410,
   "acc-garanti-bbva": 7764.16,
   "acc-garanti-bbva-kk": 69.05,
-  "acc-kuveyt-turk": 32580.43,
+  "acc-kuveyt-turk": 31465.43,
   "acc-kuveyt-turk-kk": 97500,
   "acc-ziraat-bankasi": 0,
   "acc-ziraat-bankasi-kk": 0,
@@ -4514,6 +4514,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "ax1668n3my8s7izu",
+   "date": "2026-12-29",
+   "createdAt": "2026-12-29T14:08:39.402Z",
+   "type": "out",
+   "account": "acc-kuveyt-turk",
+   "amount": 1115,
+   "title": "Komisyon"
+  },
   {
    "id": "aucbdj3zmy8s42ab",
    "date": "2026-12-29",
