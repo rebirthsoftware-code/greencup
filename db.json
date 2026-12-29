@@ -970,6 +970,16 @@
  ],
  "transactions": [
   {
+   "id": "2bebjp6lmy8s4n04",
+   "date": "2026-12-29",
+   "createdAt": "2026-12-29T14:06:24.628Z",
+   "customerId": "k0g0wjfsmub2ppuo",
+   "note": "Kredi Kartı Pos Komisyon Tutarı",
+   "type": "debt",
+   "amount": 1115,
+   "dueDate": "2027-01-12"
+  },
+  {
    "id": "x8d1d1inmy8s42aa",
    "date": "2026-12-29",
    "createdAt": "2026-12-29T14:05:57.779Z",
