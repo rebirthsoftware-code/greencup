@@ -4447,7 +4447,7 @@
   }
  ],
  "cash": {
-  "nakit": 5210,
+  "nakit": 4410,
   "acc-garanti-bbva": 7764.16,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 20580.43,
@@ -4464,6 +4464,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "htfr6a94my8odsah",
+   "date": "2026-12-29",
+   "createdAt": "2026-12-29T12:21:32.922Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 800,
+   "title": "Otobüs"
+  },
   {
    "id": "jz8bykgamy8odlcw",
    "date": "2026-12-29",
