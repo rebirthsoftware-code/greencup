@@ -4447,7 +4447,7 @@
   }
  ],
  "cash": {
-  "nakit": 360,
+  "nakit": 340,
   "acc-garanti-bbva": 14772.53,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 18580.43,
@@ -4464,6 +4464,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "us5xt48fmy8lavjf",
+   "date": "2026-12-29",
+   "createdAt": "2026-12-29T10:55:18.315Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 20,
+   "title": "Sadaka"
+  },
   {
    "id": "9sxb8l70my8hc4pu",
    "date": "2026-12-29",
