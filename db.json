@@ -4448,7 +4448,7 @@
  ],
  "cash": {
   "nakit": 210,
-  "acc-garanti-bbva": 7772.53,
+  "acc-garanti-bbva": 7764.16,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 25580.43,
   "acc-kuveyt-turk-kk": 97500,
@@ -4464,6 +4464,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "gd4v8ve3my8lckv0",
+   "date": "2026-12-29",
+   "createdAt": "2026-12-29T10:56:37.788Z",
+   "type": "out",
+   "account": "acc-garanti-bbva",
+   "amount": 8.37,
+   "title": "Komisyon"
+  },
   {
    "id": "i3k4eznlmy8lcd5o",
    "date": "2026-12-29",
