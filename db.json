@@ -970,6 +970,28 @@
  ],
  "transactions": [
   {
+   "id": "idj3v9ehmy8ou8qn",
+   "customerId": "8k6q25l9mucntoaa",
+   "type": "sale",
+   "date": "2026-12-29",
+   "createdAt": "2026-12-29T12:34:20.735Z",
+   "fromReserve": true,
+   "items": [
+    {
+     "name": "Stick Şeker Çaylak",
+     "unit": "koli",
+     "qty": 2,
+     "unitPrice": 0,
+     "amount": 0
+    }
+   ],
+   "amount": 0,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2026-12-29",
+   "note": "Depodan teslim"
+  },
+  {
    "id": "6wnzehxlmy7rpa9k",
    "date": "2026-12-28",
    "createdAt": "2026-12-28T21:06:42.107Z",
@@ -4250,8 +4272,8 @@
    "customerId": "8k6q25l9mucntoaa",
    "name": "Stick Şeker Çaylak",
    "unit": "koli",
-   "qty": 4,
-   "updatedAt": "2026-12-14T14:56:21.852Z"
+   "qty": 2,
+   "updatedAt": "2026-12-29T12:34:20.735Z"
   },
   {
    "id": "wwoqeixvmucnw9pg",
