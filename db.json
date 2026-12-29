@@ -4447,7 +4447,7 @@
   }
  ],
  "cash": {
-  "nakit": 760,
+  "nakit": 360,
   "acc-garanti-bbva": 14772.53,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 18580.43,
@@ -4464,6 +4464,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "9sxb8l70my8hc4pu",
+   "date": "2026-12-29",
+   "createdAt": "2026-12-29T09:04:18.402Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 400,
+   "title": "Ambar"
+  },
   {
    "id": "txpf3kxvmy7rqv5g",
    "date": "2026-12-28",
