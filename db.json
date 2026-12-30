@@ -983,6 +983,15 @@
  ],
  "transactions": [
   {
+   "id": "0972878amyaf06bk",
+   "date": "2026-12-30",
+   "createdAt": "2026-12-30T17:34:33.728Z",
+   "customerId": "s71b9mx2mx8r2lfm",
+   "type": "payment",
+   "amount": 21000,
+   "method": "acc-garanti-bbva"
+  },
+  {
    "id": "0wclpd9rmy8tm4a8",
    "date": "2026-12-29",
    "createdAt": "2026-12-29T14:47:59.792Z",
@@ -4573,8 +4582,8 @@
   }
  ],
  "cash": {
-  "nakit": 4690,
-  "acc-garanti-bbva": 8564.16,
+  "nakit": 4270,
+  "acc-garanti-bbva": 29564.16,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 31465.43,
   "acc-kuveyt-turk-kk": 97500,
@@ -4590,6 +4599,24 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "2gvcapfamyaf06bk",
+   "date": "2026-12-30",
+   "type": "in",
+   "amount": 21000,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "0972878amyaf06bk"
+  },
+  {
+   "id": "qsw36ep0myaeiktd",
+   "date": "2026-12-30",
+   "createdAt": "2026-12-30T17:20:52.705Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 420,
+   "title": "Yemek"
+  },
   {
    "id": "wl3n226rmyadwnua",
    "date": "2026-12-30",
