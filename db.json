@@ -4571,7 +4571,7 @@
   }
  ],
  "cash": {
-  "nakit": 3320,
+  "nakit": 3300,
   "acc-garanti-bbva": 30984.16,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 38465.43,
@@ -4588,6 +4588,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "fcv2t6u4myddb5t7",
+   "date": "2027-01-01",
+   "createdAt": "2027-01-01T19:10:25.579Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 20,
+   "title": "Yemek"
+  },
   {
    "id": "xz58g8ypmyd9048y",
    "date": "2027-01-01",
