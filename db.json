@@ -4572,7 +4572,7 @@
  ],
  "cash": {
   "nakit": 5040,
-  "acc-garanti-bbva": 24154.16,
+  "acc-garanti-bbva": 31154.16,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 38465.43,
   "acc-kuveyt-turk-kk": 97500,
@@ -4588,6 +4588,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "2kxm6shkmyczgkbv",
+   "date": "2027-01-01",
+   "createdAt": "2027-01-01T12:42:43.051Z",
+   "type": "in",
+   "account": "acc-garanti-bbva",
+   "amount": 7000,
+   "title": "Hazeran"
+  },
   {
    "id": "4j50pa2umycwitet",
    "date": "2027-01-01",
