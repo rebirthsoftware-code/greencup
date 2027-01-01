@@ -2067,15 +2067,6 @@
    "method": "nakit"
   },
   {
-   "id": "b1nuvxrxmwytv1e5",
-   "date": "2026-11-27",
-   "createdAt": "2026-11-27T10:17:31.854Z",
-   "customerId": "3rxqfynxmubhkook",
-   "type": "payment",
-   "amount": 5000,
-   "method": "acc-garanti-bbva"
-  },
-  {
    "id": "7a2akfmpmwxn4elg",
    "date": "2026-11-26",
    "createdAt": "2026-11-26T14:21:05.380Z",
@@ -4581,7 +4572,7 @@
  ],
  "cash": {
   "nakit": 5040,
-  "acc-garanti-bbva": 29154.16,
+  "acc-garanti-bbva": 24154.16,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 38465.43,
   "acc-kuveyt-turk-kk": 97500,
@@ -8224,15 +8215,6 @@
    "account": "acc-kuveyt-turk-kk",
    "amount": 390,
    "title": "Kahvaltı"
-  },
-  {
-   "id": "btolmey9mwytv1e6",
-   "date": "2026-11-27",
-   "type": "in",
-   "amount": 5000,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "b1nuvxrxmwytv1e5"
   },
   {
    "id": "ncwzz381mwxtvstz",
@@ -13558,6 +13540,14 @@
   {
    "id": "m2lts3d2mubhkoov",
    "at": "2027-01-01T12:41:53.645Z"
+  },
+  {
+   "id": "btolmey9mwytv1e6",
+   "at": "2027-01-01T12:42:10.619Z"
+  },
+  {
+   "id": "b1nuvxrxmwytv1e5",
+   "at": "2027-01-01T12:42:10.620Z"
   }
  ],
  "settings": {
