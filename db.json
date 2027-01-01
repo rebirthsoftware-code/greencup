@@ -4044,17 +4044,6 @@
    "updatedAt": "2026-09-21T16:59:15.734Z"
   },
   {
-   "id": "m2lts3d2mubhkoov",
-   "date": "2026-09-21",
-   "createdAt": "2026-09-21T16:55:26.720Z",
-   "customerId": "3rxqfynxmubhkook",
-   "type": "debt",
-   "amount": 29900,
-   "dueDate": "2026-10-10",
-   "note": "Açılış bakiyesi (devir)",
-   "updatedAt": "2026-10-24T12:01:36.322Z"
-  },
-  {
    "id": "xqzhn65jmubhj1jb",
    "date": "2026-09-21",
    "createdAt": "2026-09-21T16:54:10.056Z",
@@ -13565,6 +13554,10 @@
   {
    "id": "vk5u4ekqmvzjnyux",
    "at": "2026-12-27T12:18:34.236Z"
+  },
+  {
+   "id": "m2lts3d2mubhkoov",
+   "at": "2027-01-01T12:41:53.645Z"
   }
  ],
  "settings": {
