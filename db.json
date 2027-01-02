@@ -4583,11 +4583,20 @@
   "acc-yapi-kredi": 0,
   "acc-yapi-kredi-kk": 0,
   "acc-halkbank": 113414.94,
-  "acc-halkbank-kk": 79417.89,
+  "acc-halkbank-kk": 78489.89,
   "acc-qnb-finansbank": 0,
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "zxsldyt0mye8scgb",
+   "date": "2027-01-02",
+   "createdAt": "2027-01-02T09:51:35.435Z",
+   "type": "out",
+   "account": "acc-halkbank-kk",
+   "amount": 928,
+   "title": "Dükkan içme suyu"
+  },
   {
    "id": "fcv2t6u4myddb5t7",
    "date": "2027-01-01",
