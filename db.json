@@ -4683,15 +4683,6 @@
    "title": "Hazeran"
   },
   {
-   "id": "4j50pa2umycwitet",
-   "date": "2027-01-01",
-   "type": "in",
-   "amount": 12000,
-   "title": "Tahsilat",
-   "account": "acc-kuveyt-turk",
-   "txId": "54is19urmycwitet"
-  },
-  {
    "id": "02e4ph3qmycwhvzj",
    "date": "2027-01-01",
    "type": "in",
@@ -4738,6 +4729,15 @@
    "account": "nakit",
    "amount": 2000,
    "title": "Ambar"
+  },
+  {
+   "id": "4j50pa2umycwitet",
+   "date": "2027-01-01",
+   "type": "in",
+   "amount": 12000,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "54is19urmycwitet"
   },
   {
    "id": "0315ownvmybpfqdk",
@@ -4792,15 +4792,6 @@
    "account": "nakit",
    "amount": 270,
    "title": "Sueda"
-  },
-  {
-   "id": "2gvcapfamyaf06bk",
-   "date": "2026-12-30",
-   "type": "in",
-   "amount": 21000,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "0972878amyaf06bk"
   },
   {
    "id": "qsw36ep0myaeiktd",
@@ -4905,6 +4896,15 @@
    "title": "Yemek"
   },
   {
+   "id": "2gvcapfamyaf06bk",
+   "date": "2026-12-30",
+   "type": "in",
+   "amount": 21000,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "0972878amyaf06bk"
+  },
+  {
    "id": "mof0ag0wmy95asgx",
    "date": "2026-12-29",
    "createdAt": "2026-12-29T20:15:06.657Z",
@@ -4923,15 +4923,6 @@
    "title": "Yemek"
   },
   {
-   "id": "y2smgzxrmy8tm4a9",
-   "date": "2026-12-29",
-   "type": "in",
-   "amount": 5000,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "0wclpd9rmy8tm4a8"
-  },
-  {
    "id": "5i53f6f8my8th82d",
    "date": "2026-12-29",
    "createdAt": "2026-12-29T14:44:11.413Z",
@@ -4948,24 +4939,6 @@
    "account": "acc-kuveyt-turk",
    "amount": 1115,
    "title": "Komisyon"
-  },
-  {
-   "id": "aucbdj3zmy8s42ab",
-   "date": "2026-12-29",
-   "type": "in",
-   "amount": 19400,
-   "title": "Tahsilat",
-   "account": "acc-kuveyt-turk",
-   "txId": "x8d1d1inmy8s42aa"
-  },
-  {
-   "id": "rxmvtlcimy8s193k",
-   "date": "2026-12-29",
-   "type": "in",
-   "amount": 12600,
-   "title": "Tahsilat",
-   "account": "acc-kuveyt-turk",
-   "txId": "0qi7r7ykmy8s193k"
   },
   {
    "id": "2wfdkapvmy8qhp58",
@@ -5063,6 +5036,33 @@
    "title": "Ambar"
   },
   {
+   "id": "y2smgzxrmy8tm4a9",
+   "date": "2026-12-29",
+   "type": "in",
+   "amount": 5000,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "0wclpd9rmy8tm4a8"
+  },
+  {
+   "id": "aucbdj3zmy8s42ab",
+   "date": "2026-12-29",
+   "type": "in",
+   "amount": 19400,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "x8d1d1inmy8s42aa"
+  },
+  {
+   "id": "rxmvtlcimy8s193k",
+   "date": "2026-12-29",
+   "type": "in",
+   "amount": 12600,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "0qi7r7ykmy8s193k"
+  },
+  {
    "id": "txpf3kxvmy7rqv5g",
    "date": "2026-12-28",
    "createdAt": "2026-12-28T21:07:55.828Z",
@@ -5081,15 +5081,6 @@
    "title": "Yemek"
   },
   {
-   "id": "gzl17xxamy7b1bse",
-   "date": "2026-12-28",
-   "type": "in",
-   "amount": 7000,
-   "title": "Tahsilat",
-   "account": "acc-halkbank",
-   "txId": "vjn7pmi6my7b1bse"
-  },
-  {
    "id": "1nd4lgalmy7azcp9",
    "date": "2026-12-28",
    "createdAt": "2026-12-28T13:18:38.349Z",
@@ -5097,15 +5088,6 @@
    "account": "acc-halkbank-kk",
    "amount": 4450.67,
    "title": "Yakıt"
-  },
-  {
-   "id": "wmyvvv34my79ga96",
-   "date": "2026-12-28",
-   "type": "in",
-   "amount": 7800,
-   "title": "Tahsilat",
-   "account": "acc-kuveyt-turk",
-   "txId": "6t67uxexmy79ga95"
   },
   {
    "id": "r0za38gqmy74xds5",
@@ -5125,6 +5107,24 @@
    "account": "nakit",
    "title": "Bakiye düzeltme",
    "adjust": true
+  },
+  {
+   "id": "gzl17xxamy7b1bse",
+   "date": "2026-12-28",
+   "type": "in",
+   "amount": 7000,
+   "title": "Tahsilat",
+   "account": "acc-halkbank",
+   "txId": "vjn7pmi6my7b1bse"
+  },
+  {
+   "id": "wmyvvv34my79ga96",
+   "date": "2026-12-28",
+   "type": "in",
+   "amount": 7800,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "6t67uxexmy79ga95"
   },
   {
    "id": "3d7sw9wnmy71amsr",
@@ -6022,15 +6022,6 @@
    "title": "Kira"
   },
   {
-   "id": "xmbi3tofmxyr412f",
-   "date": "2026-12-22",
-   "type": "in",
-   "amount": 40000,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "80lp7ckjmxyr412f"
-  },
-  {
    "id": "552n1on3mxyqga13",
    "date": "2026-12-22",
    "createdAt": "2026-12-22T13:21:46.695Z",
@@ -6103,6 +6094,15 @@
    "account": "acc-garanti-bbva",
    "amount": 280,
    "title": "Yemek"
+  },
+  {
+   "id": "xmbi3tofmxyr412f",
+   "date": "2026-12-22",
+   "type": "in",
+   "amount": 40000,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "80lp7ckjmxyr412f"
   },
   {
    "id": "v8rl436gmxxs7dfn",
@@ -6472,15 +6472,6 @@
    "title": "Kahvaltı"
   },
   {
-   "id": "q1hki65xmxt0bduw",
-   "date": "2026-12-18",
-   "type": "in",
-   "amount": 6400,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "u2ay1ewhmxt0bduw"
-  },
-  {
    "id": "42ea9f9vmxsyodse",
    "date": "2026-12-18",
    "createdAt": "2026-12-18T12:25:24.686Z",
@@ -6533,6 +6524,15 @@
    "account": "nakit",
    "amount": 100,
    "title": "Çorba"
+  },
+  {
+   "id": "q1hki65xmxt0bduw",
+   "date": "2026-12-18",
+   "type": "in",
+   "amount": 6400,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "u2ay1ewhmxt0bduw"
   },
   {
    "id": "2ub54s66mxryv4m5",
@@ -6608,15 +6608,6 @@
    "title": "Yemek"
   },
   {
-   "id": "pu98xstcmxrfucvc",
-   "date": "2026-12-17",
-   "type": "in",
-   "amount": 12500,
-   "title": "Tahsilat",
-   "account": "acc-garanti-bbva",
-   "txId": "736bli26mxrfucvc"
-  },
-  {
    "id": "g7ic1gn1mxressrw",
    "date": "2026-12-17",
    "type": "in",
@@ -6662,6 +6653,15 @@
    "account": "nakit",
    "amount": 2800,
    "title": "Yağ"
+  },
+  {
+   "id": "pu98xstcmxrfucvc",
+   "date": "2026-12-17",
+   "type": "in",
+   "amount": 12500,
+   "title": "Tahsilat",
+   "account": "acc-garanti-bbva",
+   "txId": "736bli26mxrfucvc"
   },
   {
    "id": "3i2j7n0xmxqlmac4",
@@ -6717,15 +6717,6 @@
    "account": "nakit",
    "title": "Bakiye düzeltme",
    "adjust": true
-  },
-  {
-   "id": "30ig6ocimxqa5pp4",
-   "date": "2026-12-16",
-   "type": "in",
-   "amount": 8760,
-   "title": "Tahsilat",
-   "account": "acc-kuveyt-turk",
-   "txId": "43q9kr7tmxqa5pp4"
   },
   {
    "id": "0p356gfwmxqa4xmn",
@@ -6841,6 +6832,15 @@
    "title": "Kahvaltı"
   },
   {
+   "id": "30ig6ocimxqa5pp4",
+   "date": "2026-12-16",
+   "type": "in",
+   "amount": 8760,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "43q9kr7tmxqa5pp4"
+  },
+  {
    "id": "hvmoo4smmxp5819r",
    "date": "2026-12-15",
    "createdAt": "2026-12-15T20:17:34.575Z",
@@ -6866,15 +6866,6 @@
    "account": "nakit",
    "amount": 560,
    "title": "Yemek"
-  },
-  {
-   "id": "y6fcnik7mxonaxbu",
-   "date": "2026-12-15",
-   "type": "in",
-   "amount": 7644,
-   "title": "Tahsilat",
-   "account": "acc-kuveyt-turk",
-   "txId": "hxhlsdrsmxonaxbu"
   },
   {
    "id": "67fqky0xmxona9fs",
@@ -6942,6 +6933,15 @@
    "createdAt": "2026-12-15T09:37:32.677Z"
   },
   {
+   "id": "y6fcnik7mxonaxbu",
+   "date": "2026-12-15",
+   "type": "in",
+   "amount": 7644,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "hxhlsdrsmxonaxbu"
+  },
+  {
    "id": "yxvisjmemxnlkub9",
    "date": "2026-12-14",
    "createdAt": "2026-12-14T18:19:53.591Z",
@@ -6987,15 +6987,6 @@
    "title": "Grafiker"
   },
   {
-   "id": "6eoojbx8mxnan7et",
-   "date": "2026-12-14",
-   "type": "in",
-   "amount": 18000,
-   "title": "Tahsilat",
-   "account": "acc-kuveyt-turk",
-   "txId": "b423rhk3mxnan7es"
-  },
-  {
    "id": "4b0nwqxdmxn2usaa",
    "date": "2026-12-14",
    "createdAt": "2026-12-14T09:35:44.818Z",
@@ -7032,6 +7023,15 @@
    "account": "acc-kuveyt-turk",
    "transferId": "trqqx5yamxn21g4t",
    "createdAt": "2026-12-14T09:12:56.046Z"
+  },
+  {
+   "id": "6eoojbx8mxnan7et",
+   "date": "2026-12-14",
+   "type": "in",
+   "amount": 18000,
+   "title": "Tahsilat",
+   "account": "acc-kuveyt-turk",
+   "txId": "b423rhk3mxnan7es"
   },
   {
    "id": "n35fjsgtmxm9ikt9",
@@ -13135,230 +13135,6 @@
   }
  ],
  "tombstones": [
-  {
-   "id": "1qv0k8tvmu5muae8",
-   "at": "2026-09-17T16:55:00.195Z"
-  },
-  {
-   "id": "tti3b6e2mu5mw9y3",
-   "at": "2026-09-17T16:55:00.195Z"
-  },
-  {
-   "id": "6jh35dpjmu5mur2v",
-   "at": "2026-09-17T17:51:21.382Z"
-  },
-  {
-   "id": "djf86u0tmu5xqy0j",
-   "at": "2026-09-17T19:42:28.532Z"
-  },
-  {
-   "id": "j46u41wtmu5zwww6",
-   "at": "2026-09-17T20:43:25.001Z"
-  },
-  {
-   "id": "31lqnvqymu5zxjqk",
-   "at": "2026-09-17T20:43:39.899Z"
-  },
-  {
-   "id": "cyqxvoezmu6pyruo",
-   "at": "2026-09-18T08:51:34.310Z"
-  },
-  {
-   "id": "wtr2jopgmu6npsjz",
-   "at": "2026-09-19T13:30:58.689Z"
-  },
-  {
-   "id": "sa21efspmu6nlrqg",
-   "at": "2026-09-19T13:31:01.503Z"
-  },
-  {
-   "id": "7w2meuznmu6nmuma",
-   "at": "2026-09-19T13:31:03.921Z"
-  },
-  {
-   "id": "4cof17u9mu6no81w",
-   "at": "2026-09-19T13:31:06.000Z"
-  },
-  {
-   "id": "kpfwpaaqmu6npd5g",
-   "at": "2026-09-19T13:31:08.236Z"
-  },
-  {
-   "id": "35xp14kxmu6nqu4e",
-   "at": "2026-09-19T13:31:10.303Z"
-  },
-  {
-   "id": "t71w84oxmu6nrmcx",
-   "at": "2026-09-19T13:31:12.202Z"
-  },
-  {
-   "id": "b5935967mu6nsabe",
-   "at": "2026-09-19T13:31:15.436Z"
-  },
-  {
-   "id": "9m4bnnxxmu6nszl0",
-   "at": "2026-09-19T13:31:17.753Z"
-  },
-  {
-   "id": "7nvexuz0mu6zhwmy",
-   "at": "2026-09-19T13:31:20.052Z"
-  },
-  {
-   "id": "bq1w7y1lmu6zpkc9",
-   "at": "2026-09-19T13:31:24.586Z"
-  },
-  {
-   "id": "pycd0qcxmu6zq2uw",
-   "at": "2026-09-19T13:31:26.636Z"
-  },
-  {
-   "id": "0ypmkjanmu6zr74c",
-   "at": "2026-09-19T13:31:28.617Z"
-  },
-  {
-   "id": "0zlszhlwmu6zrowm",
-   "at": "2026-09-19T13:31:30.586Z"
-  },
-  {
-   "id": "5lflyw38mu6zscz9",
-   "at": "2026-09-19T13:31:32.869Z"
-  },
-  {
-   "id": "zg38dfcumu8h941i",
-   "at": "2026-09-19T14:30:01.105Z"
-  },
-  {
-   "id": "oz4hr1m4mu8fjf77",
-   "at": "2026-09-21T09:41:05.902Z"
-  },
-  {
-   "id": "7hnb32limu8figey",
-   "at": "2026-09-21T09:41:09.345Z"
-  },
-  {
-   "id": "83m59s0kmu8fjxcd",
-   "at": "2026-09-21T09:41:12.560Z"
-  },
-  {
-   "id": "eh2z4jdfmu6ziztu",
-   "at": "2026-09-21T09:54:11.780Z"
-  },
-  {
-   "id": "gxh71sgomub1z0dp",
-   "at": "2026-09-21T09:54:19.265Z"
-  },
-  {
-   "id": "tjiaeru7mub1z0do",
-   "at": "2026-09-21T09:54:19.266Z"
-  },
-  {
-   "id": "op9ibw3zmu8ffeyg",
-   "at": "2026-09-22T12:37:11.966Z"
-  },
-  {
-   "id": "bsc6e9fwmu8ftb3q",
-   "at": "2026-09-22T12:39:55.295Z"
-  },
-  {
-   "id": "cq4ru47wmu8ftnck",
-   "at": "2026-09-22T12:39:58.728Z"
-  },
-  {
-   "id": "a0orm106mu8fqswc",
-   "at": "2026-09-22T12:40:03.511Z"
-  },
-  {
-   "id": "nsr0ilmnmu8fqbbg",
-   "at": "2026-09-22T12:40:06.510Z"
-  },
-  {
-   "id": "rbzihdh9mu8fufp0",
-   "at": "2026-09-22T12:40:11.044Z"
-  },
-  {
-   "id": "x7scpdznmu8ftzwy",
-   "at": "2026-09-22T12:40:19.109Z"
-  },
-  {
-   "id": "hrcu0aekmu8fr9iw",
-   "at": "2026-09-22T12:40:27.124Z"
-  },
-  {
-   "id": "oddrhe7lmu8fnori",
-   "at": "2026-09-22T12:41:19.809Z"
-  },
-  {
-   "id": "m522p84nmu8fosj3",
-   "at": "2026-09-22T12:41:22.208Z"
-  },
-  {
-   "id": "zo5hoda1mu8fo95c",
-   "at": "2026-09-22T12:41:25.124Z"
-  },
-  {
-   "id": "z7fzbiopmu8flfkv",
-   "at": "2026-09-22T12:41:27.939Z"
-  },
-  {
-   "id": "5tvunar9mu8fgtwj",
-   "at": "2026-09-22T12:41:38.190Z"
-  },
-  {
-   "id": "woo4ngqfmu8fmqof",
-   "at": "2026-09-22T12:41:42.290Z"
-  },
-  {
-   "id": "zf3wmoasmu8fhawl",
-   "at": "2026-09-22T12:41:47.720Z"
-  },
-  {
-   "id": "envm8x5xmu8fkf6i",
-   "at": "2026-09-22T12:41:52.722Z"
-  },
-  {
-   "id": "k6jkn7jsmu8fg4zf",
-   "at": "2026-09-22T12:42:46.355Z"
-  },
-  {
-   "id": "3oos1e95muco1875",
-   "at": "2026-09-22T12:45:41.993Z"
-  },
-  {
-   "id": "2b46zc0kmuco1rcv",
-   "at": "2026-09-22T12:45:44.125Z"
-  },
-  {
-   "id": "gmb3kde8mucoex9o",
-   "at": "2026-09-23T09:03:17.311Z"
-  },
-  {
-   "id": "74bqxrn8mufjtmvd",
-   "at": "2026-09-24T13:10:07.862Z"
-  },
-  {
-   "id": "39qzdsu9mufd7rtz",
-   "at": "2026-09-24T13:10:11.664Z"
-  },
-  {
-   "id": "5q143v5emufahepr",
-   "at": "2026-09-24T13:10:30.532Z"
-  },
-  {
-   "id": "yuq4rpq2mufai16x",
-   "at": "2026-09-24T18:01:17.327Z"
-  },
-  {
-   "id": "vup81tw0muh2sh1p",
-   "at": "2026-09-30T14:47:57.654Z"
-  },
-  {
-   "id": "3b2h8w8omul61a3c",
-   "at": "2026-10-03T19:25:56.066Z"
-  },
-  {
-   "id": "0vxpcoydmul5z8ka",
-   "at": "2026-10-03T19:26:02.382Z"
-  },
   {
    "id": "3yrvme9ymufag9ed",
    "at": "2026-10-05T11:35:37.063Z"
