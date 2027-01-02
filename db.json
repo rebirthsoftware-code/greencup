@@ -4593,7 +4593,7 @@
   }
  ],
  "cash": {
-  "nakit": 3160,
+  "nakit": 3060,
   "acc-garanti-bbva": 30984.16,
   "acc-garanti-bbva-kk": 69.05,
   "acc-kuveyt-turk": 33465.43,
@@ -4610,6 +4610,15 @@
   "acc-qnb-finansbank-kk": 0
  },
  "cashMoves": [
+  {
+   "id": "ehnm6vkzmyege53x",
+   "date": "2027-01-02",
+   "createdAt": "2027-01-02T13:24:29.661Z",
+   "type": "out",
+   "account": "nakit",
+   "amount": 100,
+   "title": "Fayans"
+  },
   {
    "id": "mfjjeb7zmyefycfq",
    "date": "2027-01-02",
