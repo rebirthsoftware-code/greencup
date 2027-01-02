@@ -983,6 +983,28 @@
  ],
  "transactions": [
   {
+   "id": "8vzym3jbmyeb3j35",
+   "customerId": "k0g0wjfsmub2ppuo",
+   "type": "sale",
+   "date": "2027-01-02",
+   "createdAt": "2027-01-02T10:56:16.481Z",
+   "fromReserve": true,
+   "items": [
+    {
+     "name": "14Oz Doublewall",
+     "unit": "koli",
+     "qty": 20,
+     "unitPrice": 0,
+     "amount": 0
+    }
+   ],
+   "amount": 0,
+   "invoiced": false,
+   "payment": "pesin",
+   "dueDate": "2027-01-02",
+   "note": "Depodan teslim"
+  },
+  {
    "id": "54is19urmycwitet",
    "date": "2027-01-01",
    "createdAt": "2027-01-01T11:20:29.285Z",
@@ -4239,8 +4261,8 @@
    "customerId": "k0g0wjfsmub2ppuo",
    "name": "14Oz Doublewall",
    "unit": "koli",
-   "qty": 42,
-   "updatedAt": "2026-12-15T15:13:00.556Z"
+   "qty": 22,
+   "updatedAt": "2027-01-02T10:56:16.482Z"
   },
   {
    "id": "7unmb24umuuy94ud",
